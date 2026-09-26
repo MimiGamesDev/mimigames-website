@@ -4,33 +4,101 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex, follow" />
-    <title>Data Deletion Request | Mimi Games Studio</title>
-    <meta name="description" content="Request data deletion for Mimi Games. Learn how to manage your data and delete your advertising ID on Android devices.">
-    <link rel="canonical" href="https://www.mimigames.games/data-deletion.html" />
-    <meta name="theme-color" content="#0c0c0e" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="robots" content="index, follow" />
+    <title>Data Deletion Request | Mimi Games — iOS &amp; Google Play</title>
+    <meta name="description"
+        content="Delete your data on iOS and Android: reset your IDFA or Android Advertising ID, manage App Store and Google Play purchases, delete Game Center or Play Games data, and request deletion of anything Mimi Games holds. The current iOS release contains no SDKs, so there is nothing for it to hold.">
+    <meta name="theme-color" content="#0a0a0a">
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"></noscript>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="canonical" href="https://www.mimigames.games/data-deletion">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link rel="apple-touch-icon" href="assets/images/favicon.png">
-    <meta property="og:title" content="Data Deletion Request - Mimi Games">
-    <meta property="og:description" content="Learn how to request data deletion and manage your privacy with Mimi Games.">
+    <meta property="og:title" content="Data Deletion Request | Mimi Games">
+    <meta property="og:description"
+        content="Reset your advertising ID, delete your store purchase records, and request deletion of data Mimi Games holds — for iOS and Android.">
     <meta property="og:image" content="https://www.mimigames.games/assets/images/MIMI%20GAMES%20LOGO.jpg">
-    <meta property="og:image:alt" content="Mimi Games Studio Logo">
-    <meta property="og:url" content="https://www.mimigames.games/data-deletion.html">
+    <meta property="og:url" content="https://www.mimigames.games/data-deletion">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Mimi Games">
     <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-SPLYMMEDFJ"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-SPLYMMEDFJ');
-    </script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SPLYMMEDFJ');</script>
+    <style>
+        .policy-body { max-width: 900px; }
+        .policy-hero-links {
+            display: flex; flex-wrap: wrap; gap: 8px;
+            justify-content: center; margin-top: 18px;
+        }
+        .policy-hero-links a {
+            display: inline-flex; align-items: center; gap: 7px;
+            font-size: 12.5px; font-weight: 600;
+            padding: 9px 15px; min-height: 40px; border-radius: 999px;
+            border: 1px solid rgba(199,200,170,0.14);
+            background: rgba(199,200,170,0.05); color: var(--text-body);
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .policy-hero-links a:hover {
+            color: var(--text); border-color: rgba(196,77,46,0.45);
+            background: var(--accent-soft);
+        }
+        .toc-inner { max-width: 900px; margin: 0 auto; padding: 26px 24px 6px; }
+        .toc-label {
+            font-size: 11.5px; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 0.12em; color: var(--text-dim);
+            display: block; margin-bottom: 12px;
+        }
+        .toc-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+        .toc-pill {
+            display: inline-flex; align-items: center; gap: 7px;
+            font-size: 12.5px; font-weight: 600;
+            padding: 9px 15px; min-height: 40px; border-radius: 999px;
+            border: 1px solid rgba(199,200,170,0.14);
+            background: rgba(199,200,170,0.05); color: var(--text-body);
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .toc-pill:hover {
+            color: var(--text); border-color: rgba(196,77,46,0.45);
+            background: var(--accent-soft); transform: translateY(-1px);
+        }
+        .policy-callout.callout-ios { --callout-c: #4aa8ff; border-left-color: var(--callout-c); }
+        .policy-callout.callout-android { --callout-c: #3ddc84; border-left-color: var(--callout-c); }
+        .policy-callout.callout-ios .policy-callout-label,
+        .policy-callout.callout-android .policy-callout-label { color: var(--callout-c); }
+        .policy-clause {
+            margin: 22px 0 8px; padding: 20px 22px;
+            border: 1px solid rgba(196,77,46,0.26);
+            border-left: 3px solid var(--accent);
+            border-radius: 14px;
+            background: rgba(196,77,46,0.07);
+        }
+        .policy-clause-label {
+            display: block; font-size: 11.5px; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.1em;
+            color: var(--accent); margin-bottom: 10px;
+        }
+        .policy-clause p { margin: 0; font-style: italic; }
+        .policy-body h2, .policy-body h3 { scroll-margin-top: 96px; }
+        .platform-tag {
+            display: inline-block; font-size: 10.5px; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.08em;
+            padding: 2px 8px; border-radius: 999px; margin-right: 6px;
+            vertical-align: 1px;
+        }
+        .platform-tag.ios { background: rgba(74,168,255,0.16); color: #8cc6ff; }
+        .platform-tag.android { background: rgba(61,220,132,0.16); color: #7ff0b8; }
+        @media (max-width: 700px) {
+            .policy-body { padding: 32px 18px 64px; }
+            .policy-body h2 { font-size: 20px; margin: 44px 0 14px; }
+            .policy-body h3 { font-size: 16px; margin: 28px 0 10px; }
+            .policy-body { font-size: 15.5px; }
+            .policy-callout { padding: 20px; }
+            .toc-inner { padding: 22px 16px 4px; }
+            .policy-hero-links { justify-content: flex-start; }
+        }
+    </style>
 </head>
 
 <body>
@@ -47,250 +115,456 @@
     <div class="policy-hero">
         <div class="hero-eyebrow">Privacy &amp; Safety</div>
         <h1>Data Deletion Request</h1>
-        <p class="policy-dates">Effective Date: April 21, 2026<br>Last Updated: April 21, 2026</p>
+        <p class="policy-dates">Applies to our games on the Apple App Store and Google Play.<br>
+            Effective Date: April 21, 2026 · Last Updated: September 27, 2026
+        </p>
+        <div class="policy-hero-links">
+            <a href="privacy-policy.html">Read the privacy policy</a>
+            <a href="contact.html">Contact support</a>
+        </div>
     </div>
+
+    <nav class="policy-toc" aria-label="Data deletion sections">
+        <div class="toc-inner">
+            <span class="toc-label">Jump to a section</span>
+            <div class="toc-pills">
+                <a class="toc-pill" href="#advertising-id">Advertising ID</a>
+                <a class="toc-pill" href="#analytics">Analytics data</a>
+                <a class="toc-pill" href="#purchases">Purchases</a>
+                <a class="toc-pill" href="#social">Game Center &amp; Play Games</a>
+                <a class="toc-pill" href="#support-data">Support data</a>
+                <a class="toc-pill" href="#summary">Deletion summary</a>
+                <a class="toc-pill" href="#submit">Submit a request</a>
+            </div>
+        </div>
+    </nav>
 
     <div class="policy-body">
 
         <!-- POLICY OVERVIEW -->
         <h2>Policy Overview</h2>
         <p>
-            <strong>Mimi Games</strong> (developed by Muhammad Ahsen) is committed to your privacy.
-            This page explains exactly what data categories exist, how each can be deleted or managed,
-            and how long each is retained. It covers four distinct data domains:
-            <strong>Advertising &amp; Analytics</strong>,
-            <strong>In-App Purchases (Google Play Billing)</strong>,
-            <strong>Google Play Games Services (Leaderboards &amp; Achievements)</strong>, and
-            <strong>Technical Diagnostics</strong>.
+            <strong>Mimi Games</strong> (developed by Muhammad Ahsen) is committed to your privacy. This page
+            explains exactly which data categories exist in connection with our games, how each one can be
+            deleted or managed on <strong>both iOS and Android</strong>, and how long each is retained. It covers
+            six data domains:
+            <strong>Advertising identifiers</strong>,
+            <strong>Analytics &amp; activity data</strong>,
+            <strong>Technical diagnostics</strong>,
+            <strong>In-app purchases &amp; subscriptions</strong>,
+            <strong>Social features (Apple Game Center &amp; Google Play Games Services)</strong>, and
+            <strong>support correspondence you send to us</strong>.
         </p>
+        <div class="policy-clause">
+            <span class="policy-clause-label">Which of these apply to your build</span>
+            <p>
+                These six domains describe every Mimi Games app. What applies to
+                <em>your</em> installation depends on the version you are running, because data collection depends
+                on which features and SDKs that build contains. The current iOS release contains no third-party
+                SDKs, so it holds nothing to delete from our side &mdash; uninstalling it removes its local data,
+                and it is listed on the App Store as &ldquo;No Data Collected&rdquo;. Android builds and later
+                versions may integrate advertising, analytics or crash-reporting SDKs, and the steps below cover
+                those. The <a href="privacy-policy.html">Privacy Policy</a>, Section 3 states the same rule for
+                the whole policy.
+            </p>
+        </div>
         <p>
-            Where Mimi Games holds data on its own systems, we will respond to verified deletion
-            requests within <strong>30 days</strong>. Where data is held exclusively by a third party
-            (Google, Unity, etc.), we provide the direct self-service path to delete it.
-        </p>
-
-        <!-- 1. ADVERTISING ID -->
-        <h2>1. Advertising ID &amp; Ad-Partner Data</h2>
-        <p>
-            Data collected by our advertising partners (AdMob, Unity LevelPlay, InMobi, etc.) is
-            linked to your device's <strong>Advertising ID (AAID)</strong>. You can delete this at
-            any time:
+            Our games require no Mimi Games account, so there is no in-app account to close. What you can do
+            instead: use the self-service controls below (most data is deleted by the platform in seconds), or
+            email us a formal request. Where Mimi Games holds data on its own systems, we respond to verified
+            deletion requests <strong>within 30 days</strong> and at no cost. Where data is held exclusively by
+            Apple, Google or another third party, we give you the direct self-service path to delete it.
         </p>
         <div class="policy-callout">
-            <span class="policy-callout-label">Android</span>
+            <span class="policy-callout-label">Two ways to get this done</span>
+            <p>
+                <strong>Fastest — do it yourself:</strong> reset or delete your advertising identifier, clear the
+                app's storage, or delete your store account data. These take effect immediately and need no email.
+            </p>
+            <p>
+                <strong>Or — ask us:</strong> email
+                <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> with the subject line
+                <strong>“Data Deletion Request”</strong> and we will confirm what we deleted within 30 days. Full
+                instructions are in <a href="#submit">Submit a request</a>.
+            </p>
+        </div>
+
+        <!-- 1. ADVERTISING IDENTIFIERS -->
+        <h2 id="advertising-id">1. Advertising Identifier (IDFA &amp; AAID)</h2>
+        <p>
+            Ad-supported free games rely on an advertising identifier: the
+            <strong>IDFA</strong> on iPhone and iPad, and the <strong>Android Advertising ID (AAID)</strong> on
+            Android. In both cases you can reset or delete it yourself, immediately, and doing so removes no game
+            feature. If you do not see advertising in the game you are running, your build may not access these
+            identifiers at all &mdash; the current iOS release does not, because it contains no SDKs.
+        </p>
+
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">iOS: reset or delete your IDFA</span>
+            <ol>
+                <li>Open the <strong>Settings</strong> app.</li>
+                <li>Go to <strong>Privacy &amp; Security &gt; Tracking</strong> and turn off tracking for the
+                    game, or select <em>Ask App Not to Track</em>. Once tracking is denied, no IDFA is accessed at
+                    all.</li>
+                <li>To reset the identifier itself, go to <strong>Privacy &amp; Security &gt; Advertising &gt;
+                        Reset Advertising Identifier</strong> (recent iOS versions; earlier versions show the same
+                    control as “Reset Advertising ID”).</li>
+                <li>To clear Apple's own ad data: <strong>Privacy &amp; Security &gt; Apple Advertising &gt;
+                        Delete Advertising Data</strong>, and turn off <strong>Personalized Ads</strong>.</li>
+            </ol>
+        </div>
+
+        <div class="policy-callout callout-android">
+            <span class="policy-callout-label">Android: delete your advertising ID</span>
             <ol>
                 <li>Open <strong>Settings</strong> on your device.</li>
-                <li>Go to <strong>Google &gt; Ads</strong>.</li>
-                <li>Tap <strong>"Delete advertising ID"</strong> — takes effect immediately.</li>
+                <li>Go to <strong>Google &gt; Ads</strong> (on some devices: <em>Privacy &amp; security &gt;
+                    Ads</em>).</li>
+                <li>Tap <strong>“Delete advertising ID”</strong> — takes effect immediately. A new identifier may
+                    be generated later.</li>
+                <li>To also stop personalised ads, switch on <strong>“Opt out of Ads Personalization”</strong> on
+                    the same screen.</li>
             </ol>
         </div>
-
-        <!-- 2. ANALYTICS & ACTIVITY DATA -->
-        <h2>2. Analytics &amp; Activity Data</h2>
         <p>
-            Activity data (session length, levels completed, events) collected by
-            <strong>Firebase Analytics</strong> and <strong>Unity Analytics</strong> is used
-            anonymously to improve gameplay. To stop collection and delete associated identifiers:
+            In-game, some titles also offer a <strong>Reset Advertising ID</strong> or privacy options control that
+            performs the same reset. Ad-partner data linked to the old identifier is handled under each partner's
+            own retention policy, which we do not control; resetting or deleting the identifier severs the link
+            immediately.
         </p>
-        <div class="policy-callout">
+
+        <!-- 2. ANALYTICS -->
+        <h2 id="analytics">2. Analytics &amp; Activity Data</h2>
+        <p>
+            In builds that integrate an analytics SDK, activity data — session length, cold or warm start, levels
+            completed, tutorial steps, in-app events — is collected by our analytics providers
+            (<strong>Firebase Analytics</strong> and <strong>Unity Analytics</strong>, among others) and
+            attached to a random installation identifier rather than to you. <strong>The current iOS release
+            includes no analytics SDK, so it collects no activity data at all.</strong> If your build does
+            collect it, stop collection and generate a new identifier like this:
+        </p>
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">iOS</span>
             <ol>
-                <li>Go to <strong>Settings &gt; Apps &gt; [Game Name]</strong>.</li>
-                <li>Tap <strong>Storage &gt; Clear Cache</strong> and <strong>Clear Data</strong>.</li>
-                <li>Alternatively, <strong>reset your Advertising ID</strong> (see Section 1 above).</li>
+                <li>Delete the app and reinstall it — this generates a new instance and vendor identifier.</li>
+                <li>Or reset the advertising identifier (<em>Settings &gt; Privacy &amp; Security &gt;
+                        Advertising</em>) and clear the app's data.</li>
             </ol>
         </div>
-
-        <!-- 3. TECHNICAL DIAGNOSTICS -->
-        <h2>3. Technical Diagnostics</h2>
+        <div class="policy-callout callout-android">
+            <span class="policy-callout-label">Android</span>
+            <ol>
+                <li>Go to <strong>Settings &gt; Apps &gt; [Game]</strong>.</li>
+                <li>Tap <strong>Storage &gt; Clear cache</strong>, then <strong>Clear data</strong> if you also
+                    want local progress removed.</li>
+                <li>Alternatively, reset or delete your Advertising ID (see Section 1).</li>
+            </ol>
+        </div>
         <p>
-            Crash logs and app-performance data are collected anonymously and are not linked to any
-            specific user identity. Because of this, they <strong>cannot be manually deleted</strong>
-            but are automatically purged by our service providers according to their standard
-            retention schedules (typically <strong>90 days</strong>).
+            You can also ask us to have analytics records linked to your installation removed — see
+            <a href="#submit">Submit a request</a>.
         </p>
 
-        <!-- 4. IN-APP PURCHASES (GOOGLE PLAY BILLING) -->
-        <h2>4. In-App Purchases &amp; Google Play Billing</h2>
+        <!-- 3. DIAGNOSTICS -->
+        <h2 id="diagnostics">3. Technical Diagnostics</h2>
         <p>
-            When you make an in-app purchase, the Google Play Billing API generates transaction
-            records — including a <strong>purchase token</strong>, Order ID, product SKU, and
-            timestamp. Mimi Games receives only this anonymised confirmation data; your payment
-            credentials are held exclusively by Google.
+            In builds that integrate a crash-reporting SDK, crash logs, ANR (app-not-responding) events and
+            performance traces are collected anonymously and are not linked to any user identity, which is what
+            makes them safe to use for fixing faults. The current iOS release has no crash SDK, so it reports
+            nothing. Where they are collected, because they are not linked to you, they
+            are not linked to you, they <strong>cannot be individually deleted</strong>, and are instead purged
+            automatically by our service providers under their standard retention schedules — typically
+            <strong>90 days</strong>. If you would like us to confirm that a specific installation's diagnostics
+            have aged out, tell us the device model, OS version and approximate date in a request.
         </p>
 
-        <h3>Restore Purchases</h3>
-        <p>Non-consumable entitlements are automatically restored when you sign in with the same
-            Google account on any device via Google Play Billing — no manual action required.</p>
+        <!-- 4. PURCHASES -->
+        <h2 id="purchases">4. In-App Purchases &amp; Subscriptions</h2>
+        <p>
+            Purchases are made through the store, not through us. Apple and Google are the merchant of record and
+            hold your payment credentials; Mimi Games receives only the transaction identifier, the product
+            identifier and the entitlement status required to deliver and restore what you bought.
+        </p>
 
-        <h3>Cancel a Subscription &amp; Stop Auto-Renewal</h3>
-        <div class="policy-callout">
+        <h3>4.1 <span class="platform-tag ios">iOS</span> Apple App Store purchases &amp; subscriptions</h3>
+        <p><strong>Restore purchases:</strong> sign in to the same Apple ID that made the purchase and use the
+            in-game <strong>Restore Purchases</strong> option where available. Your entitlements are then
+            re-granted automatically. Progress that was never synchronised to Game Center cannot be recovered
+            because we never held a copy.</p>
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">iOS: cancel a subscription or stop auto-renewal</span>
+            <ol>
+                <li>Open <strong>Settings</strong> and tap your <strong>name</strong> at the top.</li>
+                <li>Tap <strong>Subscriptions</strong> (or open the App Store → your profile →
+                    <em>Subscriptions</em>).</li>
+                <li>Select the Mimi Games subscription and tap <strong>Cancel Subscription</strong>. Access
+                    continues until the end of the period you already paid for.</li>
+                <li>To cancel immediately, use <em>Report a Problem</em> in the App Store →
+                    <em>Subscriptions</em> → <em>Request a Refund</em>, then tap <strong>Continue</strong>.</li>
+            </ol>
+        </div>
+        <p><strong>Refund a purchase:</strong> refunds for digital goods are decided by Apple, and we cannot issue
+            them directly. Use
+            <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>
+            to request a refund, or see Apple's
+            <a href="https://support.apple.com/en-us/118223" target="_blank" rel="noopener">refund guidance</a>.
+            Email us with your receipt and we will support the request and make sure anything paid for is
+            unlocked.</p>
+
+        <h3>4.2 <span class="platform-tag android">Android</span> Google Play purchases &amp; subscriptions</h3>
+        <p><strong>Restore purchases:</strong> sign in to the same Google account that made the purchase, or use
+            the in-game <strong>Restore Purchases</strong> option. Google Play Billing re-grants your entitlements
+            automatically.</p>
+        <div class="policy-callout callout-android">
+            <span class="policy-callout-label">Android: cancel a subscription or stop auto-renewal</span>
             <ol>
                 <li>Open the <strong>Google Play Store</strong> app.</li>
-                <li>Tap your <strong>Profile icon</strong> → <em>Payments &amp; subscriptions</em> → <em>Subscriptions</em>.</li>
-                <li>Select the relevant game subscription and tap <strong>Cancel subscription</strong>.</li>
-                <li>Cancellation takes effect at the end of the current paid period — no further charges will be made.</li>
+                <li>Tap your <strong>profile icon</strong> → <em>Payments &amp; subscriptions</em> →
+                    <em>Subscriptions</em>.</li>
+                <li>Select the relevant game subscription and tap <strong>Cancel subscription</strong>. No further
+                    charges are made after the current period ends.</li>
             </ol>
         </div>
+        <p><strong>Refund a purchase:</strong> refunds are processed by Google under
+            <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google
+                Play's refund policy</a>. Visit
+            <a href="https://play.google.com/store/account/orderhistory" target="_blank"
+                rel="noopener">play.google.com/store/account/orderhistory</a>, locate the order and select
+            <em>Request a refund</em>, then email us if you need help.</p>
 
-        <h3>Request a Refund</h3>
-        <p>Refunds are processed by Google in accordance with the
-            <a href="https://support.google.com/googleplay/answer/2479637"
-                target="_blank">Google Play refund policy</a>.
-            To request one, visit
-            <a href="https://play.google.com/store/account/orderhistory"
-                target="_blank">play.google.com/store/account/orderhistory</a>,
-            locate the order, and select <em>Request a refund</em>.
-            For additional help, email us at
-            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>.
-        </p>
-
-        <h3>Delete Purchase Records Held by Mimi Games</h3>
-        <p>Purchase tokens and entitlement records that Mimi Games holds are retained for as long
-            as your installation is active (for entitlement validation) and up to
-            <strong>7 years</strong> for tax / accounting records as required by law. To request
-            deletion of all non-legally-required purchase records:</p>
-        <div class="policy-callout">
-            <ol>
-                <li>Email <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> with the subject line <strong>"IAP Data Deletion Request"</strong>.</li>
-                <li>Include your Google Play Order ID(s) or approximate purchase date(s) to help us locate your records.</li>
-                <li>We will confirm deletion within <strong>30 days</strong>. Note that financial records legally required for tax purposes (up to 7 years) cannot be deleted before that period expires.</li>
-            </ol>
-        </div>
-        <p>Your Google-side order history can be reviewed at
-            <a href="https://myaccount.google.com/payments-and-subscriptions"
-                target="_blank">myaccount.google.com/payments-and-subscriptions</a>.
-        </p>
-
-        <!-- 5. GOOGLE PLAY GAMES SERVICES -->
-        <h2>5. Google Play Games Services (Leaderboards &amp; Achievements)</h2>
+        <h3>4.3 Delete purchase records held by Mimi Games</h3>
         <p>
-            When you sign in to Google Play Games Services (GPGS) in our games, your
-            <strong>GPGS Player ID</strong>, high scores, achievement progress, and cloud-saved game
-            state are stored by Google. Mimi Games does not independently hold this data; it exists
-            within your Google account.
+            Purchase tokens and entitlement records that Mimi Games holds are retained while your installation is
+            active (so your purchases keep working) and for up to <strong>7 years</strong> for tax and accounting
+            records where law requires. To request deletion of all non-legally-required purchase records:
         </p>
-
-        <h3>Manage Profile Visibility</h3>
-        <p>Open the <strong>Google Play Games app</strong> → tap your profile icon → <em>Settings</em>
-            → adjust who can see your display name and scores (Public / Friends / Only you).</p>
-
-        <h3>Opt Out of Leaderboards</h3>
-        <p>In the Google Play Games app → <em>Settings</em>, you can disable leaderboard
-            participation so your scores are no longer visible to other players.</p>
-
-        <h3>Sign Out of Google Play Games</h3>
-        <p>You can sign out of GPGS from within each game's settings menu. After signing out, no
-            further data will be transmitted to Google Play Games from that session.</p>
-
-        <h3>Permanently Delete Your Google Play Games Profile</h3>
         <div class="policy-callout">
-            <span class="policy-callout-label">Permanent — Cannot Be Undone</span>
+            <span class="policy-callout-label">Purchase record deletion</span>
             <ol>
-                <li>Open the <strong>Google Play Games app</strong>.</li>
-                <li>Tap your <strong>profile icon</strong> → <em>Settings</em>.</li>
-                <li>Tap <strong>"Delete Play Games account &amp; data"</strong>.</li>
-                <li>Confirm deletion. This permanently removes your GPGS profile, all leaderboard scores, achievement records, and cloud-saved game data from Google's servers.</li>
+                <li>Email <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> with the
+                    subject line <strong>“IAP Data Deletion Request”</strong>.</li>
+                <li>Include your store order ID(s) or approximate purchase date(s) so we can locate your
+                    records, and tell us the game and platform.</li>
+                <li>We confirm deletion within <strong>30 days</strong>. Financial records that must be retained
+                    for tax purposes (up to 7 years) cannot be deleted before that period ends; we restrict them
+                    to that purpose and delete them when it expires.</li>
             </ol>
         </div>
-        <p>For a full export or deletion of data held in your Google Account (including GPGS data),
-            visit <a href="https://myaccount.google.com/data-and-privacy" target="_blank">myaccount.google.com/data-and-privacy</a>.</p>
+        <p>
+            Store-side records are yours to control: your Apple purchase history and subscriptions live in your
+            Apple ID settings, and your Google order history is at
+            <a href="https://myaccount.google.com/payments-and-subscriptions" target="_blank"
+                rel="noopener">myaccount.google.com/payments-and-subscriptions</a>.
+        </p>
+
+        <!-- 5. SOCIAL -->
+        <h2 id="social">5. Apple Game Center &amp; Google Play Games Services</h2>
+        <p>
+            If you sign in to a platform social service inside our games, your player ID, display name, avatar,
+            scores, achievements and any saved game state are held by Apple or Google. Mimi Games does not
+            independently hold this data — it exists within your Apple ID or Google account — and we do not use it
+            for advertising. You can delete it permanently yourself:
+        </p>
+
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">iOS: remove your Game Center data</span>
+                <ol>
+                    <li>Open <strong>Settings</strong> &rarr; your name &rarr; <strong>Game Center</strong> (on
+                        earlier versions: <em>Settings &gt; Game Center</em>).</li>
+                    <li>Tap <strong>Sign Out</strong> to disconnect Game Center on this device, and switch off
+                        <strong>Game Center Friends</strong> to stop sharing further.</li>
+                    <li>To delete the data one game has stored: <em>Settings &gt; [your name] &gt; iCloud &gt;
+                            Manage Account Storage &gt; [game] &gt; Delete Data</em>. This also removes that
+                        game&rsquo;s saved progress on your other devices.</li>
+                    <li>Game Center is part of your Apple Account, so Apple provides no separate &ldquo;delete
+                            Game Center account&rdquo; button. To remove the identity itself, delete your Apple
+                        Account using
+                        <a href="https://support.apple.com/en-us/102283" target="_blank" rel="noopener">Apple&rsquo;s
+                            guidance on personal information stored with your Apple Account</a>. This is
+                        irreversible.</li>
+                    <li>You can also sign out inside the game at any time; after signing out no further Game Center
+                        data is transmitted from that session.</li>
+                </ol>
+            </div>
+
+        <div class="policy-callout callout-android">
+            <span class="policy-callout-label">Android: permanently delete your Google Play Games profile</span>
+            <ol>
+                <li>Open the <strong>Google Play Games</strong> app.</li>
+                <li>Tap your <strong>profile icon</strong> → <em>Settings</em>.</li>
+                <li>Optionally set your profile to private, and disable leaderboard participation.</li>
+                <li>Tap <strong>“Delete Play Games account &amp; data”</strong> and confirm. This permanently
+                    removes your Play Games profile, leaderboard scores, achievement records and cloud-saved game
+                    data from Google's servers.</li>
+            </ol>
+        </div>
+        <p>
+            For everything else in your Google account, including Play Games data, use
+            <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">myaccount.google.com/data-and-privacy</a>.
+        </p>
+
+        <!-- 6. SUPPORT DATA -->
+        <h2 id="support-data">6. Support Correspondence &amp; Website Data</h2>
+        <p>
+            Apart from purchase records (Section 4) and anything handled by Apple or Google (Section 5), the
+            personal information Mimi Games holds about you is what you choose to send us: an email address or
+            phone number, your name if you type one, and the content of your support message, together with any
+            screenshot or video link you include. We use it to answer you and to fix the problem you reported. It is
+            never used for advertising, never shared with our ad partners, and never sold.
+        </p>
+        <ul>
+            <li><strong>To have it deleted:</strong> email
+                <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> with the subject line
+                <strong>“Support Data Deletion Request”</strong> and the email address or phone number you used
+                when contacting us. We will confirm within 30 days.</li>
+            <li><strong>Retention:</strong> support correspondence is kept for up to 24 months after the issue is
+                closed, and longer only where a tax, accounting or legal record requires it.</li>
+            <li><strong>Website analytics:</strong> aggregate, non-identifying website usage data is retained by
+                Google Analytics for up to 14 months, and can be controlled with your Google account's
+                <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">data &amp;
+                    privacy settings</a>.</li>
+        </ul>
 
         <!-- SUMMARY TABLE -->
-        <h2>Data Deletion Summary</h2>
-
+        <h2 id="summary">Data Deletion Summary</h2>
         <div class="policy-table-wrap">
-            <table class="policy-table">
+            <table class="policy-table policy-table--responsive">
                 <thead>
                     <tr>
-                        <th>Data Type</th>
-                        <th>Held By</th>
-                        <th>Deletion Method</th>
-                        <th>Retention Period</th>
+                        <th>Data type</th>
+                        <th>Held by</th>
+                        <th>Deletion method</th>
+                        <th>Retention period</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Personal Data / Accounts</td>
-                        <td>None</td>
-                        <td>Not collected</td>
-                        <td>N/A</td>
+                        <td data-label="Data type">Mimi Games account</td>
+                        <td data-label="Held by">None — our games require no sign-up</td>
+                        <td data-label="Deletion method">Nothing to delete</td>
+                        <td data-label="Retention period">Not applicable</td>
                     </tr>
                     <tr>
-                        <td>Advertising ID (AdMob / InMobi)</td>
-                        <td>Google / Ad Partners</td>
-                        <td>Settings → Google → Ads → Delete</td>
-                        <td>Instant on reset</td>
+                        <td data-label="Data type">IDFA (iOS advertising ID)</td>
+                        <td data-label="Held by">Your device and ad partners</td>
+                        <td data-label="Deletion method">Settings &gt; Privacy &amp; Security &gt; Advertising &gt;
+                            Reset Advertising Identifier, or refuse tracking</td>
+                        <td data-label="Retention period">Resets immediately</td>
                     </tr>
                     <tr>
-                        <td>Activity Data (Firebase / Unity)</td>
-                        <td>Google / Unity</td>
-                        <td>Clear App Cache &amp; Data</td>
-                        <td>Until cleared by user</td>
+                        <td data-label="Data type">AAID (Android advertising ID)</td>
+                        <td data-label="Held by">Google and ad partners</td>
+                        <td data-label="Deletion method">Settings &gt; Google &gt; Ads &gt; Delete advertising ID
+                        </td>
+                        <td data-label="Retention period">Resets immediately</td>
                     </tr>
                     <tr>
-                        <td>Crash Logs / Diagnostics</td>
-                        <td>Google / Unity</td>
-                        <td>Auto-purged (not user-deletable)</td>
-                        <td>~90 days</td>
+                        <td data-label="Data type">Analytics events &amp; installation ID</td>
+                        <td data-label="Held by">Google (Firebase), Unity and other providers, in builds
+                            that integrate them</td>
+                        <td data-label="Deletion method">Clear app data or uninstall; new ID on reinstall; or
+                            email us</td>
+                        <td data-label="Retention period">Typically 14 months in aggregate form</td>
                     </tr>
                     <tr>
-                        <td>IAP Purchase Tokens &amp; Entitlements</td>
-                        <td>Mimi Games + Google Play</td>
-                        <td>Email deletion request (see §4)</td>
-                        <td>Active account lifetime; 30 days post-request</td>
+                        <td data-label="Data type">Crash logs &amp; diagnostics</td>
+                        <td data-label="Held by">Google (Crashlytics) and Unity, in builds that
+                            integrate them</td>
+                        <td data-label="Deletion method">Not individually user-deletable — auto-purged by the
+                            provider</td>
+                        <td data-label="Retention period">Approximately 90 days</td>
                     </tr>
                     <tr>
-                        <td>IAP Financial / Tax Records</td>
-                        <td>Mimi Games + Google Play</td>
-                        <td>Legally required — cannot be deleted early</td>
-                        <td>Up to 7 years (legal obligation)</td>
+                        <td data-label="Data type">Purchase entitlements &amp; tokens</td>
+                        <td data-label="Held by">Mimi Games + the store</td>
+                        <td data-label="Deletion method">Email deletion request (Section 4.3); locally cached
+                            tokens erased on uninstall</td>
+                        <td data-label="Retention period">Active installation lifetime; deleted within 30 days of
+                            a request</td>
                     </tr>
                     <tr>
-                        <td>IAP Subscriptions</td>
-                        <td>Google Play</td>
-                        <td>Google Play → Profile → Subscriptions → Cancel</td>
-                        <td>Ends at current period close</td>
+                        <td data-label="Data type">Financial / tax purchase records</td>
+                        <td data-label="Held by">Mimi Games</td>
+                        <td data-label="Deletion method">Legally required — cannot be deleted early</td>
+                        <td data-label="Retention period">Up to 7 years (legal obligation)</td>
                     </tr>
                     <tr>
-                        <td>GPGS Player ID / Scores / Achievements</td>
-                        <td>Google (GPGS)</td>
-                        <td>GPGS App → Settings → Delete Play Games account &amp; data</td>
-                        <td>Permanent on deletion</td>
+                        <td data-label="Data type">Subscriptions</td>
+                        <td data-label="Held by">Apple App Store / Google Play</td>
+                        <td data-label="Deletion method">Cancel in Settings &gt; [name] &gt; Subscriptions (iOS) or
+                            Play Store &gt; Profile &gt; Subscriptions (Android)</td>
+                        <td data-label="Retention period">Ends at close of the current period</td>
                     </tr>
                     <tr>
-                        <td>GPGS Cloud Saves / Game State</td>
-                        <td>Google (GPGS)</td>
-                        <td>GPGS App → Settings → Delete Play Games account &amp; data</td>
-                        <td>Permanent on deletion</td>
+                        <td data-label="Data type">Game Center profile, scores, achievements, saves</td>
+                        <td data-label="Held by">Apple (Game Center)</td>
+                <td data-label="Deletion method">Settings &gt; Game Center &gt; Sign Out, delete the game's iCloud
+                            data, or delete your Apple Account</td>
+                        <td data-label="Retention period">Permanent on deletion by Apple</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data type">Play Games profile, scores, achievements, cloud saves</td>
+                        <td data-label="Held by">Google (Play Games Services)</td>
+                        <td data-label="Deletion method">Play Games app &gt; Profile &gt; Settings &gt; Delete Play
+                            Games account &amp; data</td>
+                        <td data-label="Retention period">Permanent on deletion by Google</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data type">Support correspondence (name, email, message)</td>
+                        <td data-label="Held by">Mimi Games</td>
+                        <td data-label="Deletion method">Email deletion request (Section 6)</td>
+                        <td data-label="Retention period">Up to 24 months after the issue closes</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data type">Website analytics</td>
+                        <td data-label="Held by">Google Analytics</td>
+                        <td data-label="Deletion method">Google account data &amp; privacy controls, or ask us
+                        </td>
+                        <td data-label="Retention period">Up to 14 months</td>
                     </tr>
                 </tbody>
             </table>
         </div>
 
-        <!-- SPECIFIC INQUIRIES -->
-        <h2>Specific Inquiries &amp; Formal Requests</h2>
+        <!-- SUBMIT -->
+        <h2 id="submit">Submit a Deletion Request</h2>
         <p>
-            If you have a specific inquiry regarding data handling, or wish to make a formal data
-            deletion request (including for IAP purchase records or GPGS data), please contact us at:
-            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>.
+            If any of the self-service options above does not cover what you want removed, email us and we will
+            handle it:
+        </p>
+        <div class="policy-callout">
+            <span class="policy-callout-label">Data deletion request</span>
+            <ol>
+                <li>Email <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> with the
+                    subject line <strong>“Data Deletion Request”</strong>.</li>
+                <li>Include: the type of data you want deleted (advertising ID data, analytics records, purchase
+                    records, Game Center or Play Games data, support correspondence, or website analytics), the
+                    game(s) involved, and the platform (iOS or Android).</li>
+                <li>Include any identifier that helps us find the data: your advertising ID (IDFA or AAID), your
+                    store order ID, or the email address you used when contacting support. You do not have to
+                    provide an advertising identifier — the request alone is enough for us to investigate.</li>
+                <li>We will acknowledge your request, may ask for a small amount of information to verify it, and
+                    will confirm completion <strong>within 30 days</strong> at no cost.</li>
+            </ol>
+        </div>
+        <p>
+            We do not delete anything we are legally required to retain (for example tax and accounting records
+            for up to 7 years), but we restrict that data to the required purpose and delete it once the duty
+            expires. We will always tell you what was deleted and what, if anything, we are keeping and why.
         </p>
         <p>
-            Please include in your email:
-        </p>
-        <ul>
-            <li>The type of data you want deleted (Advertising ID data, IAP records, GPGS data, etc.).</li>
-            <li>Your Google Play Order ID(s) (for IAP requests) or GPGS Player ID (for GPGS requests), if available.</li>
-            <li>The game(s) the request relates to.</li>
-        </ul>
-        <p>
-            We are committed to responding to all legitimate requests within <strong>30 days</strong>.
+            If you have a broader privacy question rather than a deletion request, please read the full
+            <a href="privacy-policy.html">Privacy Policy</a> or contact us at
+            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>. We respond to privacy and
+            legal enquiries within 30 days.
         </p>
 
         <div class="policy-footer-note">
-            <p>This page is designed to comply with Google Play Console Data Safety policies,
-                Google Play Billing API requirements for apps offering digital transactions, and
-                Google Play Games Services (GPGS) integration requirements — regarding user data
-                deletion and retention. Last updated: July 2, 2026.</p>
+            <p>This page supports compliance with Apple App Store Review Guideline 5.1.1(v) (data deletion),
+                Apple's App Tracking Transparency (ATT) requirements, Google Play Data Safety and Families Policy
+                requirements, and Google Play Billing requirements for apps that sell digital goods — for both
+                iOS and Android. Data collection on any given build depends on the SDKs that build contains; see
+                the Privacy Policy, Section 3. Last updated: September 27, 2026.</p>
         </div>
 
     </div>

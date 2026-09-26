@@ -2079,6 +2079,7 @@ section h2 { background: none; -webkit-text-fill-color: var(--text); color: var(
   max-width: 780px; margin: 0 auto;
   padding: 48px 24px 80px;
   font-size: 16px; line-height: 1.8; color: var(--text-body);
+  overflow-wrap: break-word;
 }
 .policy-body h2 {
   font-size: 22px; font-weight: 700; color: var(--text);
@@ -2159,6 +2160,33 @@ section h2 { background: none; -webkit-text-fill-color: var(--text); color: var(
 .policy-table tbody tr:hover { background: rgba(196,77,46,0.08); }
 .policy-table a { color: var(--accent); text-decoration: none; font-weight: 500; }
 .policy-table a:hover { text-decoration: underline; }
+
+/* Policy tables: opt-in stacked layout on small screens (uses data-label on each td) */
+@media (max-width: 680px) {
+  .policy-table--responsive { border: none; overflow-x: visible; }
+  .policy-table--responsive,
+  .policy-table--responsive tbody,
+  .policy-table--responsive tr,
+  .policy-table--responsive td { display: block; width: 100%; }
+  .policy-table--responsive thead { display: none; }
+  .policy-table--responsive tr {
+    background: rgba(199,200,170,0.05);
+    border: 1px solid rgba(199,200,170,0.10);
+    border-radius: 14px; padding: 8px 4px; margin-bottom: 12px;
+  }
+  .policy-table--responsive tr:hover { background: rgba(199,200,170,0.05); }
+  .policy-table--responsive td {
+    border: none; padding: 9px 16px; text-align: left !important;
+    display: flex; gap: 14px; align-items: baseline;
+  }
+  .policy-table--responsive td::before {
+    content: attr(data-label); flex: 0 0 38%;
+    font-size: 10.5px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--text-dim); line-height: 1.6;
+  }
+  .policy-table--responsive td:first-child { font-weight: 700; color: var(--text); }
+  .policy-table--responsive td:first-child::before { display: none; }
+}
 
 /* SDK grid */
 .sdk-grid {

@@ -5,21 +5,132 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow" />
-    <title>Privacy Policy | Mimi Games Studio</title>
+    <title>Privacy Policy | Mimi Games — Apple App Store &amp; Google Play</title>
     <meta name="description"
-        content="Review the privacy policy for Mimi Games. Learn how we collect, use, and protect your data across our mobile games and website.">
+        content="Mimi Games Privacy Policy for iOS and Android. The current iOS release contains no third-party SDKs and collects no data. Also covers builds that integrate advertising or analytics: ATT, IDFA, Android Advertising ID, in-app purchases, Game Center, Play Games Services, children's privacy, deletion requests, GDPR and CCPA rights.">
+    <meta name="theme-color" content="#0a0a0a">
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"></noscript>
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="canonical" href="https://www.mimigames.games/privacy-policy.html">
+    <link rel="canonical" href="https://www.mimigames.games/privacy-policy">
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link rel="apple-touch-icon" href="assets/images/favicon.png">
-    <meta property="og:title" content="Mimi Games">
+    <meta property="og:title" content="Privacy Policy | Mimi Games">
     <meta property="og:description"
-        content="Mimi Games — Mobile game studio from Pakistan. High-quality games for Android.">
+        content="How Mimi Games collects, uses, protects and deletes data across our iOS and Android games and our website — ATT, IDFA, advertising IDs, purchases, children, and your deletion rights.">
     <meta property="og:image" content="https://www.mimigames.games/assets/images/MIMI%20GAMES%20LOGO.jpg">
-    <meta property="og:url" content="https://www.mimigames.games/privacy-policy.html">
+    <meta property="og:url" content="https://www.mimigames.games/privacy-policy">
     <meta property="og:type" content="website">
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SPLYMMEDFJ"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SPLYMMEDFJ');</script>
+    <style>
+        /* Page-scoped styling for the privacy policy */
+        .policy-body { max-width: 900px; }
+
+        .policy-hero .policy-dates strong { color: var(--text); font-weight: 600; }
+        .policy-hero-links {
+            display: flex; flex-wrap: wrap; gap: 8px;
+            justify-content: center; margin-top: 18px;
+        }
+        .policy-hero-links a {
+            display: inline-flex; align-items: center; gap: 7px;
+            font-size: 12.5px; font-weight: 600;
+            padding: 9px 15px; min-height: 40px; border-radius: 999px;
+            border: 1px solid rgba(199,200,170,0.14);
+            background: rgba(199,200,170,0.05); color: var(--text-body);
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .policy-hero-links a:hover {
+            color: var(--text); border-color: rgba(196,77,46,0.45);
+            background: var(--accent-soft);
+        }
+
+        .policy-toc { margin: 0 auto 8px; }
+        .policy-toc .toc-inner {
+            max-width: 900px; margin: 0 auto; padding: 26px 24px 6px;
+        }
+        .toc-label {
+            font-size: 11.5px; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 0.12em; color: var(--text-dim);
+            display: block; margin-bottom: 12px;
+        }
+        .toc-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+        .toc-pill {
+            display: inline-flex; align-items: center; gap: 7px;
+            font-size: 12.5px; font-weight: 600;
+            padding: 9px 15px; min-height: 40px; border-radius: 999px;
+            border: 1px solid rgba(199,200,170,0.14);
+            background: rgba(199,200,170,0.05); color: var(--text-body);
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .toc-pill svg { width: 14px; height: 14px; color: var(--accent); flex-shrink: 0; }
+        .toc-pill:hover {
+            color: var(--text); border-color: rgba(196,77,46,0.45);
+            background: var(--accent-soft); transform: translateY(-1px);
+        }
+
+        .privacy-summary {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 12px; margin: 24px 0 8px;
+        }
+        .summary-card {
+            background: rgba(199,200,170,0.05);
+            border: 1px solid rgba(199,200,170,0.10);
+            border-radius: 14px; padding: 18px 18px;
+            display: flex; flex-direction: column; gap: 8px;
+        }
+        .summary-q {
+            font-size: 11.5px; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 0.08em; color: var(--accent); line-height: 1.5;
+        }
+        .summary-a { font-size: 14.5px; line-height: 1.65; color: var(--text-body); }
+
+        /* Platform colour coding for step callouts */
+        .policy-callout.callout-ios { --callout-c: #4aa8ff; border-left-color: var(--callout-c); }
+        .policy-callout.callout-android { --callout-c: #3ddc84; border-left-color: var(--callout-c); }
+        .policy-callout.callout-ios .policy-callout-label,
+        .policy-callout.callout-android .policy-callout-label { color: var(--callout-c); }
+
+        .policy-clause {
+            margin: 24px 0 10px; padding: 20px 22px;
+            border: 1px solid rgba(74,168,255,0.26);
+            border-left: 3px solid #4aa8ff;
+            border-radius: 14px;
+            background: rgba(74,168,255,0.07);
+        }
+        .policy-clause-label {
+            display: block; font-size: 11.5px; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.1em;
+            color: #8cc6ff; margin-bottom: 10px;
+        }
+        .policy-clause p { margin: 0; font-style: italic; }
+
+        .policy-body h2 { scroll-margin-top: 96px; }
+        .policy-body h3 { scroll-margin-top: 96px; }
+        .policy-body .anchor-target { scroll-margin-top: 96px; }
+
+        .platform-tag {
+            display: inline-block; font-size: 10.5px; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.08em;
+            padding: 2px 8px; border-radius: 999px; margin-right: 6px;
+            vertical-align: 1px;
+        }
+        .platform-tag.ios { background: rgba(74,168,255,0.16); color: #8cc6ff; }
+        .platform-tag.android { background: rgba(61,220,132,0.16); color: #7ff0b8; }
+
+        @media (max-width: 700px) {
+            .policy-body { padding: 32px 18px 64px; }
+            .policy-body h2 { font-size: 20px; margin: 44px 0 14px; }
+            .policy-body h3 { font-size: 16px; margin: 28px 0 10px; }
+            .policy-body { font-size: 15.5px; }
+            .policy-callout { padding: 20px; }
+            .toc-inner { padding: 22px 16px 4px; }
+            .policy-hero-links { justify-content: flex-start; }
+        }
+    </style>
 </head>
 
 <body>
@@ -36,588 +147,1559 @@
     <div class="policy-hero">
         <div class="hero-eyebrow">Legal</div>
         <h1>Privacy Policy</h1>
-        <p class="policy-dates">Effective Date: April 12, 2026<br>Last Updated: July 2, 2026</p>
+        <p class="policy-dates">Applies to our games on the <strong>Apple App Store</strong> and
+            <strong>Google Play</strong>, and to <strong>www.mimigames.games</strong>.<br>
+            Effective Date: <strong>April 12, 2026</strong> · Last Updated:
+            <strong>September 27, 2026</strong>
+        </p>
+        <div class="policy-hero-links">
+            <a href="data-deletion.html">Delete your data</a>
+            <a href="contact.html">Contact support</a>
+            <a href="terms-of-use.html">Terms of Use</a>
+        </div>
     </div>
+
+    <nav class="policy-toc" aria-label="Privacy Policy sections">
+        <div class="toc-inner">
+            <span class="toc-label">Jump to a section</span>
+            <div class="toc-pills">
+                <a class="toc-pill" href="#app-scope">Build scope</a>
+                <a class="toc-pill" href="#summary">At a glance</a>
+                <a class="toc-pill" href="#data-collected">What we collect</a>
+                <a class="toc-pill" href="#att">iOS: ATT &amp; IDFA</a>
+                <a class="toc-pill" href="#aaid">Android: Ad ID</a>
+                <a class="toc-pill" href="#partners">SDK partners</a>
+                <a class="toc-pill" href="#game-services">Game Center &amp; Play Games</a>
+                <a class="toc-pill" href="#purchases">In-app purchases</a>
+                <a class="toc-pill" href="#children">Children</a>
+                <a class="toc-pill" href="#choices">Opt-outs</a>
+                <a class="toc-pill" href="#deletion">Deletion &amp; retention</a>
+                <a class="toc-pill" href="#rights">Your legal rights</a>
+                <a class="toc-pill" href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
 
     <div class="policy-body">
 
+        <!-- IDENTIFICATION -->
+        <div class="policy-callout">
+            <span class="policy-callout-label">Who we are</span>
+            <p>
+                <strong>Data Controller / Developer:</strong> Mimi Games (Muhammad Ahsen), Sargodha, Punjab,
+                Pakistan<br>
+                <strong>Games covered by this policy:</strong> Rogue Wheel: Catapult Thrower, Xtremeversity,
+                and Puzzle Verse: Mini Games Hub (Android on Google Play, iPhone and iPad on the Apple App Store)<br>
+                <strong>Privacy, legal &amp; data requests:</strong>
+                <a href="mailto:developer@mimigames.games">developer@mimigames.games</a><br>
+                <strong>Player support:</strong>
+                <a href="mailto:support@mimigames.games">support@mimigames.games</a> ·
+                <a href="tel:+923044593186">+92 304 4593186</a><br>
+                <strong>Website:</strong> <a href="https://www.mimigames.games" target="_blank"
+                    rel="noopener">www.mimigames.games</a><br>
+                <strong>Dedicated deletion page:</strong> <a href="data-deletion.html">data-deletion.html</a>
+            </p>
+        </div>
+
+        <!-- CURRENT BUILD STATUS -->
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">Current iOS release &mdash; the short answer</span>
+            <p>
+                The current iOS release of our apps contains <strong>no third-party SDKs</strong>. It collects no
+                data, does not access your IDFA, does not track you, and serves no third-party advertising
+                &mdash; which is exactly what the App Store listing declares as
+                <strong>&ldquo;No Data Collected&rdquo;</strong>. The rest of this policy describes what applies
+                to builds that <em>do</em> integrate advertising, analytics or other SDKs. See
+                <a href="#app-scope">Section 3</a> for the full scope rule.
+            </p>
+        </div>
+
+        <!-- 1. INTRODUCTION -->
+        <h2 id="scope">1. Introduction, Scope &amp; the Standards We Follow</h2>
         <p>
-            <strong>Developer:</strong> Mimi Games<br>
-            <strong>Game Name:</strong> Rogue Wheel: Catapult Brawl, Xtremeversity, Puzzle Verse: Mini Games Hub<br>
-            <strong>Contact Email:</strong> <a href="mailto:developer@mimigames.games">developer@mimigames.games</a><br>
-            <strong>Website:</strong> <a href="https://www.mimigames.games" target="_blank">https://www.mimigames.games</a>
+            Your privacy matters to us. This Privacy Policy explains, in plain language, what information our
+            games and our website collect, why we collect it, who receives it, how long we keep it, and how you
+            can control or delete it. It is written to be read — not to be bypassed.
         </p>
-
-        <h2>1. Introduction</h2>
-        <p>At Mimi Games, your privacy is very important to us. We are committed to providing a safe and secure
-            gaming experience for all users. This Privacy Policy explains what information is collected, how it
-            is used, and how we keep it safe. This policy is designed to align with Google Play Developer
-            Policies, the General Data Protection Regulation (GDPR), the California Consumer Privacy Act (CCPA),
-            and the Children's Online Privacy Protection Act (COPPA).</p>
-        <p>Our Games may uses multiple advertising networks—including <strong>Google AdMob, Unity LevelPlay
-                (powered by IronSource), Unity Ads, and InMobi</strong>—to serve advertisements. And
-            analytics SDKs including <strong>Firebase and Unity Analytics</strong> for analytics
-            and collecting diagnostic and crash reports along with in game interactions for retention and game
-            improvement.
-            These networks may collect anonymous data such as device identifiers, IP addresses, or ad
-            interactions to deliver
-            personalized or non-personalized ads. Mimi Games does not have direct access to or control over this
-            data; it is handled by each respective third-party network in accordance with their individual
-            Privacy Policies. For users under 16 years of age, or where applicable by law, only non-personalized
-            ads will be shown.</p>
-        <p>Our game may also collect limited diagnostic and performance-related data (such as crash logs, app
-            install details, and performance parameters). This information is used solely for monitoring app
-            performance, diagnosing crashes, and improving stability and user experience.</p>
-        <p>Game preferences (such as volume settings, progress level, and XP) are stored locally on your device
-            and are never transmitted to us or to third parties. If cloud-saving is introduced in the future,
-            this Privacy Policy will be updated accordingly.</p>
-        <p>Please note: Some anonymous technical data (such as ANRs, crash reports, session length, cold/warm
-            starts, and general installation details like country of install) may be automatically collected by
-            Google Play Console. This data is anonymized, does not contain personally identifiable information,
-            and is used only for app functionality and analytics purposes (e.g., performance monitoring,
-            diagnostics, and improvements).</p>
-        <p>In summary, Mimi Games works with established third-party SDKs for advertising and analytics. These
-            partners may collect anonymous data such as device identifiers, IP addresses, or ad interactions.
-            <strong>Unity Analytics</strong>, and <strong>Firebase</strong> (including Crashlytics, Remote
-            Config, Cloud Messaging, and database services) are used in our games to track user interactions in
-            the app just to provide better user experience. Mimi Games explicitly does <strong>not</strong>
-            collect any personal or sensitive data from users directly.
+        <p>This policy applies to:</p>
+        <ul>
+            <li>Our games distributed on the <strong>Apple App Store</strong> (iPhone and iPad) and on
+                <strong>Google Play</strong> (Android phones, tablets and Chromebooks), including all updates of
+                those apps.</li>
+            <li>Our website at <strong>www.mimigames.games</strong>, including our support and legal pages.</li>
+            <li>Our player support channels (email, phone/WhatsApp and the support form).</li>
+        </ul>
+        <p>
+            It does not apply to third-party content or services that we do not operate, such as the Apple App
+            Store, Google Play, or a social network account that you choose to use — those are governed by their
+            own privacy policies.
         </p>
-
-        <h2>Advertising and Third-Party SDKs</h2>
-        <p>Our games use multiple advertising SDKs to serve ads and support monetization. These include
-            <strong>Google AdMob</strong>, <strong>Unity LevelPlay (IronSource)</strong>, <strong>Unity
-                Ads</strong>, and <strong>InMobi</strong>, among other ad networks via mediation. To provide a
-            functional and free-to-play experience, we partner with these trusted third-party vendors. Each
-            vendor processes data under their own privacy policy (see Section 4 below).
-        </p>
-
-        <h3>1. Data Collection by Advertising SDKs</h3>
-        <p>When you play our game, the advertisement SDK may automatically collect and process certain
-            information, including:</p>
-        <ul>
-            <li><strong>Advertising Identifiers:</strong> Such as the Android Advertising ID (AAID) or iOS ID for Advertisers (IDFA).</li>
-            <li><strong>Device Information:</strong> Device model, operating system version, battery level, and system settings.</li>
-            <li><strong>Approximate Location:</strong> General location derived from your IP address (e.g., city or zip code).</li>
-            <li><strong>App Interactions:</strong> Data regarding your interaction with ads (e.g., clicks, views, and rewarded video completion).</li>
-        </ul>
-
-        <h3>2. Purpose of Collection</h3>
-        <p>The data collected is used for:</p>
-        <ul>
-            <li><strong>Ad Personalization:</strong> Showing ads that are relevant to your interests.</li>
-            <li><strong>Ad Measurement:</strong> Tracking ad performance and ensuring proper credit for ad interactions.</li>
-            <li><strong>Fraud Detection:</strong> Identifying invalid clicks and protecting the game from malicious activity.</li>
-            <li><strong>Diagnostics:</strong> Monitoring SDK performance and app stability.</li>
-        </ul>
-
-        <h3>3. Privacy Links &amp; Opt-Outs</h3>
-        <p>For more details on how advertisers process your data, please visit <a
-                href="https://policies.google.com/technologies/ads"
-                target="_blank">Google Advertising Privacy &amp; Terms</a>. You can opt out of personalized
-            advertising at any time by adjusting your device settings:</p>
-        <ul>
-            <li><strong>Android:</strong> Settings &gt; Google &gt; Ads &gt; Opt out of Ads Personalization (or "Reset Advertising ID").</li>
-            <li><strong>iOS:</strong> Settings &gt; Privacy &gt; Apple Advertising &gt; Turn off Personalized Ads.</li>
-        </ul>
-
-        <h2>2. Data Collection</h2>
-        <p>Our Gamea uses advertising SDKs including Google AdMob, Unity LevelPlay (IronSource), Unity Ads, and
-            InMobi to serve advertisements. And SDKs like Unity Analytics and Firebase for analytics purposes
-            and tracking users retention, ingame interactions and diagnostic data for
-            for improving our games and better retention. These partners may collect anonymous data such as
-            device identifiers, IP addresses, or ad interactions to deliver personalized or non-personalized
-            ads. Mimi Games does not have access to or share this data; it is handled by Google in accordance
-            with their Privacy Policy. The data collected may also include app info and performance data and
-            device identifiers, which are automatically gathered through Google Play Console and Unity Analytics
-            for the sole purpose of monitoring app performance and improving stability.</p>
-        <p>Specifically, the following categories may be collected:</p>
-        <ul>
-            <li><strong>Crash Logs</strong> – Collected automatically for analytics to identify and fix technical issues.</li>
-            <li><strong>Diagnostics</strong> – Collected automatically for analytics to monitor app performance and stability and non-personal technical info like crash logs and device battery/energy usage to ensure the SDK runs smoothly.</li>
-            <li><strong>Other App Performance Data</strong> – Collected automatically for analytics to understand how the app is functioning across devices.</li>
-            <li><strong>Device or Other IDs</strong> – Such as device model or operating system version, collected automatically for analytics and to help improve compatibility.</li>
-            <li><strong>Usage Data</strong> - Information about how you interact with the game and ads, including app launch times, taps, and video views.</li>
-        </ul>
-
-        <p><strong>Additional Data Collected for Advertising Purposes</strong></p>
-        <p>When ads are displayed, our advertising partners (such as Google AdMob, Unity LevelPlay, Unity Ads,
-            and InMobi) may collect the following information:</p>
-        <ul>
-            <li><strong>Device Identifiers:</strong> The Google Mobile Ads SDK automatically collects identifiers like the Android Advertising ID (AAID) or ID for Advertisers (IDFA) to track user preferences.</li>
-            <li><strong>IP Address:</strong> General location (e.g., city or zip code) derived from the device's IP address to show localized ads.</li>
-            <li><strong>Interaction with Ads:</strong> Collected data may include information like clicks, impressions, etc.</li>
-            <li><strong>Advertising ID:</strong> Collected for personalized or non-personalized ad serving.</li>
-        </ul>
-        <p>This data is anonymized and used only to serve ads and measure ad performance. Mimi Games does not
-            collect or access this data directly.</p>
-
-        <p><strong>Google Analytics for Firebase</strong></p>
-        <p>We use Firebase Analytics to understand how players interact with our games. Firebase automatically
-            collects certain user identifiers, including:</p>
-        <ul>
-            <li><strong>Mobile Ad Identifiers:</strong> Android Advertising ID (AAID) — used to associate analytics events with a device without identifying the user personally.</li>
-            <li><strong>Firebase Installation IDs:</strong> A unique, randomly generated identifier assigned to each app install, used to attribute events to a specific installation instance.</li>
-            <li><strong>Analytics Usage Data:</strong> Behavioral data such as session duration, in-app events, and levels completed — used to understand how players engage with the game.</li>
-        </ul>
-        <p>This data is used strictly to analyze app performance, user retention, and gameplay engagement to
-            help us improve the game. It is not used for advertising targeting and is handled by Google in
-            accordance with the <a href="https://firebase.google.com/support/privacy"
-                target="_blank">Firebase Privacy Policy</a>.</p>
-
-        <p>We do <strong>not</strong> directly collect:</p>
-        <ul>
-            <li>Personal information (e.g., name, phone number)</li>
-            <li>Raw financial information such as credit card numbers or bank account details. <em>Note: When you make an in-app purchase, payment processing is handled entirely by Google Play Billing; Mimi Games only receives anonymised transaction confirmation data (see Section 4 — In-App Purchases below).</em></li>
-            <li>Contact lists, photos, media, or files from your device</li>
-            <li>Health or fitness information</li>
-            <li>Personal communications, in-game chats, message, or voice chats within the game</li>
-        </ul>
-        <p><strong>Important:</strong> This data collection is anonymous and does not include personally
-            identifiable information. It is handled automatically by Google (AdMob / Ad Manager), Unity
-            LevelPlay (IronSource), Unity Ads, InMobi, Unity Analytics, Firebase, and other integrated
-            third-party SDKs—not by Mimi Games directly.</p>
-
-        <h2>3. Purpose of Data Collection</h2>
-        <p>The data collected through Google AdMob, Google Play Console, Google Analytics, Firebase and Unity
-            Analytics is used for
-            advertisements and analytics purposes. This helps us ensure the app works smoothly across different
-            devices and operating systems with personalized and non-personalized ads and to track users ingame
-            interactions.</p>
-        <p><strong>User Choice for Personalized Ads</strong><br>
-            Users may choose to disable personalized ads by opting out in their device settings. For Android
-            devices, this can be done through the Google Settings → Ads → Opt out of Ads Personalization. Mimi
-            Games respects user choices and only uses personalized ads if consent is provided. Users under 16
-            years of age will always see non-personalized ads.</p>
-
-        <p>Specifically, the data is used for:</p>
-        <ul>
-            <li><strong>Ad Personalization</strong> – To serve ads that are relevant to your interests and gaming habits based on your prior interactions with this and other apps.</li>
-            <li><strong>Ad Delivery &amp; Measurement</strong> – To display advertisements within the game and measure their performance, such as tracking if an ad was clicked or if a rewarded video was watched to completion.</li>
-            <li><strong>Analytics &amp; Performance</strong> – To analyze how the game performs and how users interact with ads to improve overall user experience.</li>
-            <li><strong>Fraud Prevention &amp; Security</strong> – To detect and prevent malicious activity, invalid clicks, or fraudulent behavior that could harm the game's ecosystem.</li>
-            <li><strong>Monitoring App Performance</strong> – To understand how the app behaves on different devices and OS versions.</li>
-            <li><strong>Diagnosing Crashes and Technical Issues</strong> – To quickly identify and fix errors or bugs.</li>
-            <li><strong>Improving Stability and User Experience</strong> – To enhance gameplay quality, optimize performance, and provide a smoother experience.</li>
-        </ul>
-        <p>No personal and sensitive user data is collected. Data collected is anonymous and used strictly for technical improvements and advertisement purposes.</p>
-
-        <h2>4. In-App Purchases &amp; Google Play Billing</h2>
-
-        <h3>4.1 Digital Purchase Disclosures</h3>
-        <p>Some of our apps and games offer <strong>optional digital purchases</strong> (such as virtual
-            currencies, cosmetic items, remove-ads upgrades, or other premium content). All such transactions
-            are processed exclusively through the <strong>Google Play Billing API</strong>. At no point does
-            Mimi Games access, store, or transmit your raw payment credentials (e.g., credit card numbers,
-            bank account details, or Google Pay tokens). Payment processing, authentication, and final charge
-            authorisation are handled entirely by Google in accordance with the
-            <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice&ldl=en"
-                target="_blank">Google Payments Privacy Notice</a> and
-            <a href="https://play.google.com/about/play-terms/index.html"
-                target="_blank">Google Play Terms of Service</a>.
-        </p>
-
-        <h3>4.2 Data Collected for Purchases</h3>
-        <p>When you initiate or complete an in-app purchase, the following categories of data are generated
-            and processed to <strong>fulfil the digital product</strong> and <strong>prevent fraud</strong>:
+        <p>
+            This policy is designed to align with, and to support compliance with, all of the following:
         </p>
         <ul>
-            <li><strong>Transaction Details:</strong> A Google-issued <em>purchase token</em>, Order ID, product SKU/ID, and purchase timestamp generated by the Google Play Billing API for each successful transaction.</li>
-            <li><strong>Purchase History:</strong> A record of which digital products have been purchased on a given installation so that entitlements (e.g., unlocked content, restored purchases) can be granted correctly.</li>
-            <li><strong>Device Parameters:</strong> Technical identifiers provided by the Google Play Billing API (such as the device's Android version, Play Store version, and network state at the time of the transaction) used solely to validate receipts and detect anomalous or fraudulent purchase patterns.</li>
-            <li><strong>Acknowledgement &amp; Consumption Status:</strong> Whether a consumable product has been consumed or a non-consumable product has been acknowledged, to prevent duplicate grants and accidental refund loops.</li>
+            <li><strong>Apple App Store Review Guidelines</strong>, including Guideline <strong>5.1 (Privacy)</strong>,
+                5.1.1 (Data Collection and Storage), 5.1.2 (Data Use and Sharing), 5.1.4 (Apps for Kids) and the
+                rules for apps offering in-app purchase.</li>
+            <li>Apple's <strong>App Tracking Transparency (ATT)</strong> framework introduced in
+                <strong>iOS/iPadOS 14.5</strong>, and Apple's definition of “tracking”.</li>
+            <li><strong>Google Play Developer Program Policies</strong>, the Google Play
+                <strong>Data Safety</strong> section requirements, the <strong>Families Policy</strong>, and the
+                Google Play Billing requirements for apps that sell digital goods.</li>
+            <li>The <strong>General Data Protection Regulation (GDPR)</strong> and <strong>UK GDPR</strong>, the
+                <strong>California Consumer Privacy Act (CCPA)</strong> as amended by the CPRA, and the
+                <strong>Children's Online Privacy Protection Act (COPPA)</strong>, together with other applicable
+                national laws such as PIPEDA and applicable children's codes of practice.</li>
         </ul>
-        <p>Mimi Games does <strong>not</strong> collect your name, billing address, payment method, or any
-            other personally identifiable financial information as part of this process. All sensitive
-            payment data is processed and stored by Google Play and is governed solely by Google's policies.
+        <p>
+            Where a provision of this policy is more protective than the minimum required by a platform or law,
+            we follow the more protective provision. If you are in the European Economic Area, the United Kingdom
+            or Switzerland and additional country-specific rights apply, those rights are in addition to those
+            described here.
         </p>
 
-        <h3>4.3 Purpose of Purchase Data</h3>
-        <p>Purchase-related data is used exclusively for the following purposes:</p>
-        <ul>
-            <li><strong>Product Fulfilment:</strong> To unlock, grant, or restore the digital item(s) the user purchased.</li>
-            <li><strong>Fraud Prevention &amp; Security:</strong> To verify purchase authenticity via server-side receipt validation against the Google Play Developer API, detect unusual transaction patterns, and prevent unauthorised access to premium content.</li>
-            <li><strong>Customer Support:</strong> To assist users who report missing purchases or request refunds.</li>
-            <li><strong>Legal &amp; Financial Compliance:</strong> To satisfy accounting, tax, and consumer-protection legal obligations.</li>
-        </ul>
-
-        <h3>4.4 Retention of Purchase Data</h3>
-        <p>Purchase tokens and associated transaction records are retained <strong>for as long as the
-                user's app installation (or linked account, if applicable) remains active</strong>. This is
-            necessary to:</p>
-        <ul>
-            <li>Continuously validate entitlements and prevent fraudulent re-use of consumed tokens.</li>
-            <li>Enable purchase restoration if the user reinstalls the app or switches devices.</li>
-            <li>Maintain records required by applicable financial and consumer-protection regulations.</li>
-        </ul>
-        <p>Upon uninstalling the app or submitting a verified data-deletion request to
-            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>, locally cached purchase tokens are erased. Any
-            server-side transaction records are deleted within <strong>30 days</strong> of a valid
-            deletion request, except where retention is required by law (e.g., tax records, which are
-            kept for up to 7 years as mandated by applicable regulations).
-        </p>
-
-        <h3>4.5 Children's Policy Note — Billing Compliance (COPPA &amp; Google Families Policy)</h3>
-        <p>Mimi Games' primary audience for its games is users <strong>aged 16 and above</strong>. However,
-            to the extent that any Mimi Games title is made available to, or could be accessed by, children
-            under the age of 13, the following safeguards are applied to the billing system:</p>
-        <ul>
-            <li><strong>COPPA Compliance:</strong> The Google Play Billing integration complies fully with the Children's Online Privacy Protection Act (COPPA). We do not knowingly collect personal information from children under 13 in connection with any purchase transaction.</li>
-            <li><strong>Google Families Policy Compliance:</strong> Where a game is tagged under Google Play's Families Policy, all in-app purchase flows adhere to the
-                <a href="https://support.google.com/googleplay/android-developer/answer/9893335"
-                    target="_blank">Google Play Families Policy</a>
-                requirements, including the requirement that purchases by users under 18 require explicit parental/guardian approval.</li>
-            <li><strong>Parental Permission Requirement:</strong> Where our game is accessible to children under 13, in-app purchases are gated behind Google Play's built-in parental-consent mechanism (Parental Controls → Require Authentication for Purchases). Mimi Games does not implement any alternative checkout flow that bypasses this requirement.</li>
-            <li><strong>No Targeted Marketing to Children:</strong> Purchase prompts and promotional offers are never targeted at users who have been identified as children under 13.</li>
-        </ul>
-        <p>If you are a parent or guardian and have concerns about an in-app purchase made by a child,
-            please contact Google Play Support for refund assistance and contact us at
-            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> so we can investigate and take appropriate action.
-        </p>
-
-        <h3>4.6 User Controls — Restore, Cancel &amp; Refunds</h3>
-        <p>You have the following controls over in-app purchases and subscriptions at any time:</p>
-        <ul>
-            <li><strong>Restore Purchases:</strong> Non-consumable items and entitlements can be restored at any time. Open the game and use the in-game <em>Restore Purchases</em> option (if available), or simply sign in with the same Google account on a new device — Google Play Billing will automatically re-grant your entitlements.</li>
-            <li><strong>Manage Subscriptions &amp; Auto-Renewal:</strong> If you purchase a recurring subscription through our game, it will <strong>auto-renew</strong> at the end of each billing period unless cancelled. To view, pause, or cancel a subscription before the next renewal date, open the <em>Google Play Store</em> → tap your profile icon → <em>Payments &amp; subscriptions</em> → <em>Subscriptions</em>, then select the relevant title and tap <em>Cancel subscription</em>. Cancellation takes effect at the end of the current paid period; you will not be charged again after that date.</li>
-            <li><strong>Request a Refund:</strong> Refund eligibility and processing are governed entirely by
-                <a href="https://support.google.com/googleplay/answer/2479637"
-                    target="_blank">Google Play's refund policy</a>.
-                To request a refund, visit
-                <a href="https://play.google.com/store/account/orderhistory"
-                    target="_blank">play.google.com/store/account/orderhistory</a>,
-                find the relevant order, and select <em>Request a refund</em>. For further assistance contact us at
-                <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>.</li>
-            <li><strong>Delete Purchase History from Google:</strong> Your order history and transaction records held by Google can be reviewed at
-                <a href="https://myaccount.google.com/payments-and-subscriptions"
-                    target="_blank">myaccount.google.com/payments-and-subscriptions</a>. For deletion of records from Mimi Games' systems, submit a request to
-                <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> and we will respond within 30 days.</li>
-        </ul>
-
-        <h3>4.7 Legal Basis, Data Sharing Restrictions &amp; Data Safety</h3>
-
-        <p><strong>Legal Basis for Processing (GDPR)</strong></p>
-        <p>For users in the European Economic Area (EEA), United Kingdom, or other jurisdictions
-            subject to GDPR or equivalent data-protection law, Mimi Games processes purchase-related
-            data on the following legal bases:</p>
-        <ul>
-            <li><strong>Contractual Necessity (Art. 6(1)(b) GDPR):</strong> Processing of purchase tokens, Order IDs, and entitlement records is necessary to perform the contract with you — i.e., to deliver the digital product or service you paid for and to honour your entitlements going forward.</li>
-            <li><strong>Legitimate Interest (Art. 6(1)(f) GDPR):</strong> Fraud detection, receipt validation, and duplicate-grant prevention are carried out on the basis of Mimi Games' legitimate interest in maintaining the integrity of its products and protecting both the business and honest players from fraudulent activity.</li>
-            <li><strong>Legal Obligation (Art. 6(1)(c) GDPR):</strong> Retention of financial and tax records for up to 7 years is carried out to comply with applicable accounting and tax law.</li>
-        </ul>
-
-        <p><strong>Purchase Data Is Never Sold or Shared for Advertising</strong></p>
-        <p>Mimi Games does <strong>not</strong> sell, rent, trade, or otherwise disclose purchase
-            transaction data (including purchase tokens, Order IDs, or entitlement records) to
-            any third party for advertising, marketing, profiling, or any purpose other than
-            those explicitly listed in §4.3 above. Purchase data is never shared with our
-            advertising partners (AdMob, Unity LevelPlay, InMobi, etc.) and is not used to
-            build advertising profiles.</p>
-
-        <p><strong>Google Play Data Safety Form</strong></p>
-        <p>In addition to this Privacy Policy, Mimi Games maintains a
-            <strong>Google Play Data Safety Form</strong> for each published app. That form
-            declares, in the format required by Google, exactly which data types are collected,
-            whether they are shared with third parties, whether they are optional, and how they
-            are used. The Data Safety section is visible on each app's Google Play Store listing.
-            This Privacy Policy and the Data Safety Form are kept in sync; if there is any
-            apparent conflict, this Privacy Policy governs.</p>
-
-        <h2>Push Notifications</h2>
-        <p>We may send push notifications to your device for game updates, promotions, and other relevant
-            messages—<strong>only if you have agreed to receive them</strong>.</p>
-        <p>You can turn off push notifications at any time by adjusting your device's notification settings:</p>
-        <ul>
-            <li><strong>Android:</strong> Settings &gt; Apps &gt; [Game Name] &gt; Notifications &gt; Turn off.</li>
-            <li><strong>iOS:</strong> Settings &gt; Notifications &gt; [Game Name] &gt; Allow Notifications &gt; Off.</li>
-        </ul>
-        <p>Push notifications may be powered by <strong>Firebase Cloud Messaging (FCM)</strong>. FCM does not
-            use notification data for advertising purposes. For more details, see the <a
-                href="https://firebase.google.com/support/privacy"
-                target="_blank">Firebase Privacy Policy</a>.</p>
-
-        <h2>5. Third-Party Services &amp; SDKs We Use</h2>
-        <p>We integrate third-party services and software development kits (SDKs) for analytics, advertising,
-            and monetization. These third parties may collect user data under their privacy policies.
-            <strong>Please note:</strong> We do not use every service listed below in each of our games; we may
-            use a subset of them depending on the specific title.
-        </p>
-
-        <h3>5.1 Advertising Partners</h3>
+        <!-- 2. DEFINITIONS -->
+        <h2 id="definitions">2. Key Terms Used in This Policy</h2>
         <div class="policy-table-wrap">
-            <table class="policy-table">
+            <table class="policy-table policy-table--responsive">
                 <thead>
                     <tr>
-                        <th>Partner</th>
-                        <th style="text-align:right;">Privacy Policy</th>
+                        <th>Term</th>
+                        <th>Meaning</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Google (AdMob, Ad Manager)</td>
-                        <td style="text-align:right;"><a href="https://policies.google.com/privacy?hl=en-US" target="_blank">Privacy ↗</a></td>
+                        <td data-label="Term">IDFA</td>
+                        <td data-label="Meaning">Identifier for Advertisers — the Apple advertising identifier
+                            for a device. It can be reset by the user in iOS Settings, and is only accessed with
+                            permission under ATT.</td>
                     </tr>
                     <tr>
-                        <td>Unity (LevelPlay, Ads)</td>
-                        <td style="text-align:right;"><a href="https://unity3d.com/legal/privacy-policy" target="_blank">Privacy ↗</a></td>
+                        <td data-label="Term">AAID / Android Advertising ID</td>
+                        <td data-label="Meaning">The advertising identifier assigned by Google Play services on an
+                            Android device. Users can reset or delete it at any time in Android Settings.</td>
                     </tr>
                     <tr>
-                        <td>IronSource</td>
-                        <td style="text-align:right;"><a href="https://developers.ironsrc.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/" target="_blank">Privacy ↗</a></td>
+                        <td data-label="Term">ATT</td>
+                        <td data-label="Meaning">Apple's App Tracking Transparency framework. On iOS 14.5 and
+                            later, an app must ask permission before it tracks you across other companies' apps
+                            and websites.</td>
                     </tr>
                     <tr>
-                        <td>InMobi</td>
-                        <td style="text-align:right;"><a href="https://www.inmobi.com/privacy-policy" target="_blank">Privacy ↗</a></td>
+                        <td data-label="Term">Tracking (Apple's definition)</td>
+                        <td data-label="Meaning">Linking data collected from your device with data from other
+                            companies' sources to serve ads based on your activity across apps and websites, or
+                            to share your data with a data broker for that purpose.</td>
                     </tr>
                     <tr>
-                        <td>AppLovin</td>
-                        <td style="text-align:right;"><a href="https://www.applovin.com/privacy/" target="_blank">Privacy ↗</a></td>
+                        <td data-label="Term">Device ID</td>
+                        <td data-label="Meaning">A non-advertising identifier generated by your operating system,
+                            such as the iOS identifier for vendors (IDFV) or the Android app-set / instance ID.</td>
                     </tr>
                     <tr>
-                        <td>Facebook (Meta)</td>
-                        <td style="text-align:right;"><a href="https://www.facebook.com/privacy/policy/" target="_blank">Privacy ↗</a></td>
+                        <td data-label="Term">App Instance ID</td>
+                        <td data-label="Meaning">A random, reinstall-generated identifier (for example a Firebase
+                            Installation ID) that groups events from one installation of the app on one device. It
+                            does not contain your name or contact details.</td>
                     </tr>
                     <tr>
-                        <td>Mintegral</td>
-                        <td style="text-align:right;"><a href="https://www.mintegral.com/en/privacy" target="_blank">Privacy ↗</a></td>
+                        <td data-label="Term">Personal information</td>
+                        <td data-label="Meaning">Information that identifies or can reasonably be linked to you,
+                            such as your email address, or an identifier combined with other data.</td>
                     </tr>
                     <tr>
-                        <td>Chartboost</td>
-                        <td style="text-align:right;"><a href="https://www.chartboost.com/legal/privacy-policy/" target="_blank">Privacy ↗</a></td>
-                    </tr>
-                    <tr>
-                        <td>Pangle</td>
-                        <td style="text-align:right;"><a href="https://www.pangleglobal.com/privacy/enduser-en" target="_blank">Privacy ↗</a></td>
-                    </tr>
-                    <tr>
-                        <td>TikTok</td>
-                        <td style="text-align:right;"><a href="https://ads.tiktok.com/i18n/official/policy/privacy" target="_blank">Privacy ↗</a></td>
+                        <td data-label="Term">Support correspondence</td>
+                        <td data-label="Meaning">Emails, form messages and call records you send to us, together
+                            with the email address you use to contact us.</td>
                     </tr>
                 </tbody>
             </table>
         </div>
 
-        <h3>5.2 Analytics and Performance Monitoring</h3>
-        <div class="sdk-grid">
-            <div class="sdk-item"><span class="sdk-name">GameAnalytics</span><a href="https://gameanalytics.com/trust/privacy/privacy-notice" class="sdk-link" target="_blank">Privacy ↗</a></div>
-            <div class="sdk-item"><span class="sdk-name">AppMetrica</span><a href="https://appmetrica.yandex.com/docs/en/data-security/gdpr" class="sdk-link" target="_blank">Privacy ↗</a></div>
-            <div class="sdk-item"><span class="sdk-name">Adjust</span><a href="https://www.adjust.com/terms/privacy-policy" class="sdk-link" target="_blank">Privacy ↗</a></div>
-            <div class="sdk-item"><span class="sdk-name">ByteBrew</span><a href="https://docs.bytebrew.io/BBSettings/privacypolicy" class="sdk-link" target="_blank">Privacy ↗</a></div>
-            <div class="sdk-item"><span class="sdk-name">Firebase</span><a href="https://firebase.google.com/support/privacy" class="sdk-link" target="_blank">Privacy ↗</a></div>
-            <div class="sdk-item"><span class="sdk-name">Google Analytics</span><a href="https://support.google.com/analytics/answer/9019185?hl=en" class="sdk-link" target="_blank">Privacy ↗</a></div>
+                <!-- 3. APP-SPECIFIC AND VERSION-BASED SCOPE -->
+        <h2 id="app-scope">3. App-Specific &amp; Version-Based Data Collection</h2>
+        <p>
+            What an app collects is determined by the features its build actually contains &mdash; not by this
+            document alone. The sections below that describe advertising identifiers, App Tracking Transparency,
+            the Android Advertising ID, third-party partners, analytics, crash diagnostics, social sign-in and push
+            notifications apply <strong>only to builds that integrate the SDK or feature in question</strong>.
+        </p>
+
+        <div class="policy-clause">
+            <span class="policy-clause-label">Version-scope clause</span>
+            <p>
+                &ldquo;Certain features or SDKs described in this Privacy Policy&mdash;such as third-party
+                advertising networks (Google AdMob, Unity LevelPlay, Unity Ads, InMobi) or analytics
+                tools&mdash;may not be active in all of our games or in initial releases of specific app versions.
+                If an app build does not contain third-party SDKs, no such data is collected or processed for that
+                version. Data collection practices described in this policy apply only when the respective SDKs or
+                features are integrated and active in the app build.&rdquo;
+            </p>
         </div>
 
-        <h3>5.3 Social Media and Authentication SDKs</h3>
-        <div class="sdk-grid">
-            <div class="sdk-item"><span class="sdk-name">Facebook SDK</span><a href="https://www.facebook.com/privacy/policy/" class="sdk-link" target="_blank">Privacy ↗</a></div>
-            <div class="sdk-item"><span class="sdk-name">Google Play Games SDK</span><a href="https://play.google/developer-content-policy/" class="sdk-link" target="_blank">Privacy ↗</a></div>
-            <div class="sdk-item"><span class="sdk-name">Apple Game Center SDK</span><a href="https://www.apple.com/legal/privacy/data/en/game-center/" class="sdk-link" target="_blank">Privacy ↗</a></div>
+        <h3>3.1 Disclosure status by build</h3>
+        <div class="policy-table-wrap">
+            <table class="policy-table policy-table--responsive">
+                <thead>
+                    <tr>
+                        <th>Build</th>
+                        <th>Third-party SDKs</th>
+                        <th>Data collected by the app</th>
+                        <th>Store disclosure</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Build">Current iOS release (Apple App Store)</td>
+                        <td data-label="Third-party SDKs"><strong>None</strong></td>
+                        <td data-label="Data collected by the app">None &mdash; no data collection, no
+                            advertising-identifier access, no tracking, no third-party advertising</td>
+                        <td data-label="Store disclosure">App Privacy: <strong>&ldquo;No Data Collected&rdquo;</strong></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Build">Current Android releases (Google Play)</td>
+                        <td data-label="Third-party SDKs">Only those declared for that title</td>
+                        <td data-label="Data collected by the app">Only the categories declared in that
+                            title&rsquo;s Data Safety form</td>
+                        <td data-label="Store disclosure">Data Safety: declared per title</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Build">Any future build that adds advertising or analytics</td>
+                        <td data-label="Third-party SDKs">Only those compiled into that build and declared for
+                            it</td>
+                        <td data-label="Data collected by the app">Only the categories declared for that
+                            build</td>
+                        <td data-label="Store disclosure">App Privacy and Data Safety updated in the same
+                            release as the build</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Build">This website (www.mimigames.games)</td>
+                        <td data-label="Third-party SDKs">Google Analytics 4</td>
+                        <td data-label="Data collected by the app">Aggregate site usage, plus anything you choose
+                            to send us through the support form</td>
+                        <td data-label="Store disclosure">Not an app &mdash; not part of any App Privacy or
+                            Data Safety answer</td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
 
-        <h3>5.4 Billing &amp; Payments</h3>
-        <div class="sdk-grid">
-            <div class="sdk-item"><span class="sdk-name">Google Play Billing API</span><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice&ldl=en" class="sdk-link" target="_blank">Privacy ↗</a></div>
+        <h3>3.2 How to check the build you have installed</h3>
+        <ol>
+            <li>On iPhone or iPad, open the game&rsquo;s page in the App Store and scroll to
+                <strong>App Privacy</strong>. It lists the data types the shipped build collects.</li>
+            <li>On Android, open the game&rsquo;s page in Google Play, scroll to <strong>Data safety</strong>,
+                and compare it with the table above.</li>
+            <li>If either store page says something different from this policy, treat the store page as the
+                description of your build and tell us at
+                <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> so we can correct the
+                mismatch.</li>
+        </ol>
+
+        <h3>3.3 Our three-surface rule</h3>
+        <p>
+            Apple expects three things to agree: the <strong>app binary</strong>, the <strong>App Privacy
+            answers</strong>, and this <strong>privacy policy</strong>. Google requires the same consistency
+            between the binary, the <strong>Data Safety</strong> form and this policy. We therefore commit to
+            the following &mdash; which is why you can rely on a single policy URL instead of a separate page per
+            version:
+        </p>
+        <ul>
+            <li>We never ship a build containing an SDK that is not declared for that build.</li>
+            <li>We never declare, in a store form or in this policy, a data category the build does not
+                actually collect.</li>
+            <li>Before any release that adds or removes a data category, an SDK or a purpose, we update this
+                policy, the App Privacy answers and the Data Safety form <strong>in the same release</strong>.</li>
+            <li>Where a build integrates an SDK, that SDK&rsquo;s own privacy manifest and required-reason API
+                declarations ship inside the build, so the binary, the label and this policy describe the same
+                behaviour.</li>
+        </ul>
+
+<!-- SUMMARY -->
+        <h2 id="summary">4. Your Privacy at a Glance</h2>
+        <p>The short answers to the questions players and parents ask us most often.</p>
+        <div class="privacy-summary">
+            <div class="summary-card">
+                <span class="summary-q">Do I need an account to play?</span>
+                <span class="summary-a">No. Our games have no Mimi Games sign-up. Optional Google Play Games or
+                    Apple Game Center features are governed by Google and Apple, not by us.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">Do you collect my name, phone, contacts or photos?</span>
+                <span class="summary-a">No. The apps never ask for your name, phone number, contacts, photos,
+                    files, precise location, or health data.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">Do you collect my email address?</span>
+                <span class="summary-a">Only if you choose to contact us — by email, phone or the support form.
+                    We use it solely to answer you. See Section 13.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">Does the current iOS app collect anything?</span>
+                <span class="summary-a">No. The current iOS release contains no third-party SDKs, so it collects
+                    no data, does not read your IDFA and shows no third-party ads. Its App Store listing says
+                    &ldquo;No Data Collected&rdquo;.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">Why might I see ads, and what identifies me?</span>
+                <span class="summary-a">Ads keep the games free. In a build that includes ad SDKs, partners may
+                    use your IDFA (iOS, only with your permission) or AAID (Android), plus device and
+                    ad-interaction data. See Section 3.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">Can I refuse tracking or personalized ads?</span>
+                <span class="summary-a">Yes, at any time, on both platforms, without losing any game feature.
+                    Exact steps in Section 15.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">Do you sell or share my personal information?</span>
+                <span class="summary-a">No. We do not sell, rent, trade or share personal information for
+                    money. We are not required to post a “Do Not Sell or Share” link for this reason.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">Can you delete my data?</span>
+                <span class="summary-a">Yes. Self-service options and a verified deletion request path, answered
+                    within 30 days, are in Section 16 and on our
+                    <a href="data-deletion.html">data deletion page</a>.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">Is my data encrypted?</span>
+                <span class="summary-a">All data leaves your device over encrypted HTTPS/TLS connections, and
+                    our providers encrypt it at rest. Details in Section 17.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">What about children?</span>
+                <span class="summary-a">Our games are not directed at children under 13. Known children and
+                    users who decline tracking always receive non-personalized ads, and no IDFA is accessed for
+                    them. See Section 14.</span>
+            </div>
+            <div class="summary-card">
+                <span class="summary-q">Is this the same as the store privacy label?</span>
+                <span class="summary-a">This policy is the detailed explanation. The per-title App Store
+                    “App Privacy” answers and Google Play “Data Safety” forms must match it, and are updated in
+                    the same release whenever anything changes here.</span>
+            </div>
         </div>
 
-        <p><strong>Disclaimer:</strong> Third-party services have their own privacy policies, which we do not control.</p>
+                <!-- WHAT WE COLLECT -->
+        <h2 id="data-collected">5. What Information We Collect</h2>
+        <p>
+            Our games work without an account and are designed around data minimisation. The table below is the
+            complete catalogue of data categories that a Mimi Games app, its integrated SDKs, or our website
+            <em>may</em> process. Read the <strong>&ldquo;Applies when&rdquo;</strong> column together with
+            <a href="#app-scope">Section 3</a>: a category applies to you only if your build actually contains the
+            feature that collects it. The current iOS release collects none of them.
+        </p>
+        <div class="policy-table-wrap">
+            <table class="policy-table policy-table--responsive">
+                <thead>
+                    <tr>
+                        <th>Data category</th>
+                        <th>Examples</th>
+                        <th>Purpose</th>
+                        <th>Platforms</th>
+                        <th>Applies when</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Data category">Advertising identifiers</td>
+                        <td data-label="Examples">IDFA (with ATT permission), AAID, IDFV / app instance ID</td>
+                        <td data-label="Purpose">Ad delivery, frequency capping, measurement, fraud prevention,
+                            analytics grouping</td>
+                        <td data-label="Platforms">iOS &amp; Android</td>
+                        <td data-label="Applies when">Only builds that integrate an ad or analytics SDK. Not
+                            collected in the current iOS release.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">Device information</td>
+                        <td data-label="Examples">Model, OS and version, language, screen resolution, battery
+                            level, network type, free storage</td>
+                        <td data-label="Purpose">Compatibility, performance diagnostics, SDK stability</td>
+                        <td data-label="Platforms">iOS &amp; Android</td>
+                        <td data-label="Applies when">Only where an SDK reads device attributes off the device.
+                            Read on-device for compatibility in every build, but transmitted only in builds with
+                            such an SDK.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">Approximate location</td>
+                        <td data-label="Examples">City or region inferred from IP address; coarse location from
+                            the operating system</td>
+                        <td data-label="Purpose">Regional ad relevance, language defaults, legal
+                            requirements</td>
+                        <td data-label="Platforms">iOS &amp; Android</td>
+                        <td data-label="Applies when">Only builds that integrate an ad or analytics SDK, and then
+                            only as a coarse, IP-derived region &mdash; never precise GPS.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">Ad interaction data</td>
+                        <td data-label="Examples">Impressions, clicks, rewarded-ad completion, skip events,
+                            conversion attribution</td>
+                        <td data-label="Purpose">Ad measurement, revenue calculation, invalid-traffic
+                            prevention</td>
+                        <td data-label="Platforms">iOS &amp; Android</td>
+                        <td data-label="Applies when">Only ad-supported builds. No advertising is served at all in
+                            the current iOS release.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">Usage &amp; analytics events</td>
+                        <td data-label="Examples">Session start, session length, cold/warm start, levels
+                            completed, tutorial steps, feature usage, country of install</td>
+                        <td data-label="Purpose">Retention and balance analysis, crash triage, improving
+                            difficulty and onboarding</td>
+                        <td data-label="Platforms">iOS &amp; Android</td>
+                        <td data-label="Applies when">Only builds that integrate an analytics SDK. Not collected in
+                            the current iOS release.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">Crash &amp; performance diagnostics</td>
+                        <td data-label="Examples">Crash stack traces, ANR events, error messages, frame timings,
+                            start-up traces, SDK error codes</td>
+                        <td data-label="Purpose">Fixing bugs and crashes, prioritising fixes by frequency</td>
+                        <td data-label="Platforms">iOS &amp; Android</td>
+                        <td data-label="Applies when">Only builds that integrate a crash-reporting or analytics
+                            SDK. Not collected in the current iOS release.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">In-app purchase &amp; entitlement records</td>
+                        <td data-label="Examples">Store transaction ID, product ID, purchase or subscription
+                            status, entitlement flag, restore state</td>
+                        <td data-label="Purpose">Delivering and restoring purchases, fraud prevention,
+                            subscription management, support, tax and accounting</td>
+                        <td data-label="Platforms">iOS &amp; Android</td>
+                        <td data-label="Applies when">Any build that offers in-app purchases or subscriptions.
+                            No payment credentials are ever received in any build.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">Social features (only if you sign in)</td>
+                        <td data-label="Examples">Game Center or Play Games player ID, display name, avatar,
+                            scores, achievements, saved game state</td>
+                        <td data-label="Purpose">Leaderboards, achievements, cross-device progress, profile
+                            display</td>
+                        <td data-label="Platforms">iOS (Game Center) &amp; Android (Play Games)</td>
+                        <td data-label="Applies when">Only builds that include the feature, and only after you
+                            choose to sign in. Held by Apple or Google, not by us.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">Push notification token</td>
+                        <td data-label="Examples">APNs device token or Firebase Cloud Messaging registration
+                            token</td>
+                        <td data-label="Purpose">Delivering notifications you have agreed to receive</td>
+                        <td data-label="Platforms">iOS &amp; Android</td>
+                        <td data-label="Applies when">Only builds that send notifications, and only after you
+                            grant notification permission.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">Support correspondence</td>
+                        <td data-label="Examples">Your name, email address, the game and device you mention, your
+                            message, any screenshot link you send</td>
+                        <td data-label="Purpose">Answering your request, reproducing and fixing bugs, preventing
+                            fraud, keeping a record of what we agreed</td>
+                        <td data-label="Platforms">Website &amp; email</td>
+                        <td data-label="Applies when">Website, email and phone only. The apps never collect
+                            this.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data category">Website analytics</td>
+                        <td data-label="Examples">IP-derived city, browser and device type, pages viewed, referrer
+                            URL, timestamps</td>
+                        <td data-label="Purpose">Understanding how the site is used so we can fix broken pages
+                            and improve support</td>
+                        <td data-label="Platforms">Website</td>
+                        <td data-label="Applies when">This website only, via Google Analytics 4. It is not part of
+                            any app build and is not part of any App Privacy or Data Safety answer.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-        <h2>6. Google Play Games Services (GPGS)</h2>
-
-        <p>Some of our games integrate <strong>Google Play Games Services (GPGS)</strong>, a social
-            gaming platform operated by <strong>Google LLC</strong>. When a player signs in to GPGS
-            within our game, certain data is transmitted to Google's infrastructure to power
-            leaderboards, achievements, and cross-device progress saving. This section explains
-            exactly what data is shared, why, and how players can manage or delete it.</p>
-
-        <h3>6.1 Data Collected &amp; Transmitted to Google Play Games Services</h3>
-        <p>When a player authenticates with Google Play Games Services inside our game, the
-            following data is transmitted to or processed by Google LLC:</p>
-        <ul>
-            <li><strong>Google Play Games Player ID:</strong> A unique pseudonymous identifier assigned by Google to the player's Google Play Games account. This ID is used to associate leaderboard entries, achievement progress, and game-state data with the correct player profile.</li>
-            <li><strong>Game Progress Metrics:</strong> Incremental achievement progress (e.g., step counters toward multi-step achievements), unlocked achievement IDs, and in-game milestone flags are submitted to the GPGS API so that achievement data is synchronised across sessions and devices.</li>
-            <li><strong>High Scores (Leaderboards):</strong> A player's best score for each leaderboard-enabled game mode is submitted to Google's leaderboard infrastructure so it can be ranked and displayed publicly (or within a friends list, depending on the player's privacy settings).</li>
-            <li><strong>Game State / Saved Progress:</strong> Where cloud-save is enabled, gameplay state (such as completed levels, unlocked items, and settings) may be stored via the GPGS Saved Games API to allow players to resume progress after reinstalling or switching devices.</li>
-            <li><strong>Display Name &amp; Avatar:</strong> The player's chosen Google Play Games display name and avatar image (as set in their Google Play Games profile) may be retrieved and shown inside the game's UI for personalisation purposes. Mimi Games does not store this data on its own servers.</li>
-        </ul>
-        <p>This integration is powered by <strong>Google LLC (Google Play Services)</strong>.
-            All data transmitted through GPGS is governed by the
-            <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a> and the
-            <a href="https://developers.google.com/games/services/terms" target="_blank">Google Play Games Services Terms of Service</a>.
-            Mimi Games does not control or have independent access to the underlying personal
-            data held in a player's Google Account.
+<h3>5.1 Gameplay data stored only on your device</h3>
+        <p>
+            Settings, sound preferences, level progress, XP, unlocks and cosmetic items are stored locally on
+            your device. They are not transmitted to us or to any third party. If you uninstall the app, that
+            local data is removed with it, and it cannot be recovered by us. Cloud saving, where a title supports
+            it, is described in Section 10 and is handled by Apple Game Center or Google Play Games Services
+            rather than by us.
         </p>
 
-        <h3>6.2 Purpose of Processing</h3>
-        <p>Data transmitted to Google Play Games Services is used exclusively for the following purposes:</p>
+        <h3 id="not-collected">5.2 What we never collect</h3>
+        <p>Our games do not request, access or transmit any of the following:</p>
         <ul>
-            <li><strong>Social Gaming Features:</strong> Displaying the player's high scores on public or friends-only leaderboards, unlocking and syncing achievements (including incremental multi-step achievements), and rewarding Google Play Games profile XP for in-game accomplishments.</li>
-            <li><strong>Cross-Device Progress Saving:</strong> Storing incremental game progress so that players retain their achievements, scores, and game state if they switch devices, reinstall the app, or log in on a different Android device.</li>
-            <li><strong>Player Identity &amp; Personalisation:</strong> Associating in-game actions with the correct GPGS Player ID to ensure accurate leaderboard ranking and achievement attribution.</li>
+            <li>Your name, phone number, postal address or date of birth (unless you voluntarily include them in
+                a support message).</li>
+            <li>Your contacts, photo library, camera roll, files or documents.</li>
+            <li>Precise GPS location. We never ask for location permission; coarse, IP-derived region may be
+                inferred by ad partners for regional ad content.</li>
+            <li>Health, fitness, biometric or religious or political beliefs data.</li>
+            <li>Microphone or camera recordings, and no in-game voice or text chat.</li>
+            <li>Card numbers, bank details, Apple ID passwords or Google account passwords. Payment credentials
+                never reach our systems — Apple and Google process them as merchant of record.</li>
+            <li>Contents of your emails, SMS, call history or other apps.</li>
         </ul>
-        <p>Mimi Games does <strong>not</strong> use GPGS data for advertising targeting,
-            profiling, or any purpose beyond the social gaming features described above.</p>
 
-        <h3>6.3 User Control &amp; Data Deletion</h3>
-        <p>Players have full control over their Google Play Games profile and the data
-            associated with it. You can manage or delete your data at any time using the
-            following methods:</p>
+        <h3>5.3 How the data is collected</h3>
         <ul>
-            <li><strong>Manage Profile Visibility:</strong> Open the <em>Google Play Games app</em> → Profile → Settings to control whether your display name and scores are visible publicly, to friends only, or only to you.</li>
-            <li><strong>Opt Out of Leaderboards:</strong> Within the Google Play Games app → Settings, you can disable leaderboard participation so your scores are no longer visible to other players.</li>
-            <li><strong>Delete Google Play Games Profile Data:</strong> Open the <em>Google Play Games app</em> → Profile icon → Settings → <em>Delete Play Games account &amp; data</em>. This permanently removes your GPGS profile, leaderboard entries, achievement records, and cloud-saved game data from Google's servers.</li>
-            <li><strong>Sign Out:</strong> You can sign out of Google Play Games at any time from within the game's settings menu. After signing out, no further data will be transmitted to GPGS from that session.</li>
-            <li><strong>Google Account Data Request:</strong> For a full export or deletion of data held in your Google Account (including GPGS data), visit
-                <a href="https://myaccount.google.com/data-and-privacy" target="_blank">myaccount.google.com/data-and-privacy</a>.</li>
+            <li><strong>Automatically by the app and its SDKs</strong> as the game runs, in builds that include them.</li>
+            <li><strong>With your permission</strong>, where a permission is required — most importantly the
+                ATT prompt on iOS and the notification permission on both platforms.</li>
+            <li><strong>By you</strong>, if you choose to contact our support team or submit a deletion
+                request.</li>
         </ul>
-        <p>If you have concerns about GPGS data that you cannot resolve through the methods
-            above, please contact us at
-            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> and we will assist where possible.
+
+        <h3>5.4 Where the data is processed</h3>
+        <p>
+            Data is processed on servers operated by Apple, Google, Unity, Meta, InMobi and other providers named
+            in Section 8, primarily in the United States, the European Economic Area and India. Mimi Games does
+            not operate its own public cloud storage for player data; where we hold a record ourselves (for
+            example a support email or a purchase receipt record), it is held in access-restricted company
+            accounts. See Section 19 for international transfer safeguards.
         </p>
 
-        <h2>7. Data Sharing</h2>
-        <p>Our advertising partners (including Google AdMob, Unity LevelPlay, Unity Ads, and InMobi) collect
-            diagnostic user data like device information, location from IP, and advertising IDs for
-            advertisement delivery and measurement.</p>
-        <p>The limited diagnostic and anonymous performance data (such as crash logs and device information) is
-            collected automatically by trusted services like Google Play Console, Google AdMob, Firebase and
-            Unity Analytics for the sole purpose of advertisement, app performance monitoring and crash
-            reporting.</p>
-        <p>Data is collected for advertising, marketing, or personalization by our advertising partners
-            (including Google AdMob, Unity LevelPlay, Unity Ads, and InMobi) automatically.
-            No personal or sensitive data is ever collected or transmitted.
-            Data remains anonymous and is used only to improve stability and user experience.</p>
-        <p>Mimi Games remains the Data Controller. Google and Unity act as Data Processors. For in-app
-            purchases specifically, Google Play acts as the Merchant of Record and processes all payment
-            data under its own policies; Mimi Games receives only anonymised transaction confirmation
-            data (purchase tokens, Order IDs) as described in Section 4.</p>
-
-        <h2>8. Children's Privacy</h2>
-        <p>Our game is intended for users aged 16 and above and is not designed for children under the age of
-            13. We do not knowingly collect, use, or share any personal or sensitive information from children.
+                <!-- iOS ATT -->
+        <h2 id="att">6. iOS: App Tracking Transparency (ATT) and the IDFA</h2>
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">Applies only to builds that actually track</span>
+            <p>
+                This section applies to iPhone and iPad builds that integrate an advertising or analytics SDK
+                capable of tracking. <strong>The current iOS release does not track, does not access your IDFA,
+                and therefore does not show an ATT prompt at all</strong> &mdash; there is nothing for you to
+                decide and no identifier for us to read. If no prompt appears when you first open the game, that
+                is why. Everything below describes what happens in a build that does include such SDKs.
+            </p>
+        </div>
+        <p>
+            In a build that does track, on iOS or iPadOS <strong>14.5 or later</strong>, the app presents an
+            <strong>App Tracking Transparency (ATT)</strong> prompt before any tracking takes place. The prompt
+            explains that we, and our advertising partners, would like to access your
+            <strong>Identifier for Advertisers (IDFA)</strong> to show more relevant advertising and to measure
+            whether those ads work.
         </p>
-        <p>If you are a parent or guardian and believe that a child under 13 has accessed our game and provided
-            any personal data, please contact us immediately at <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>. We will review the situation and take
-            appropriate action, including deleting any such information if it exists.</p>
-
-        <p><strong>Age Restriction Disclaimer</strong></p>
-        <p>This game is intended for users aged 16 and above. It is not designed for children under 13 years of
-            age. By downloading and playing this game, you confirm that you meet the minimum age requirement.
+        <p><strong>If you tap &ldquo;Allow&rdquo;</strong>:</p>
+        <ul>
+            <li>Our advertising and mediation partners &mdash; including Google AdMob, Unity LevelPlay (powered
+                by IronSource), Unity Ads and InMobi, where those SDKs are integrated &mdash; may access your IDFA
+                to serve personalized advertising and to measure ad performance, subject to their own privacy
+                policies.</li>
+            <li>You may still see non-personalized ads, but the app gains no additional access to your IDFA.</li>
+        </ul>
+        <p><strong>If you tap &ldquo;Ask App Not to Track&rdquo;</strong> (or decline the prompt):</p>
+        <ul>
+            <li>Your IDFA is <strong>not</strong> accessed, and no tracking occurs across other companies'
+                apps and websites.</li>
+            <li>Our ad partners fall back to contextual or non-personalized advertising, which is not linked to
+                you across apps or websites.</li>
+            <li><strong>No game feature is lost.</strong> Purchases, social features, gameplay and support all
+                continue to work exactly the same way.</li>
+        </ul>
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">Change your iOS tracking choice at any time</span>
+            <ol>
+                <li>Open the <strong>Settings</strong> app.</li>
+                <li>Go to <strong>Privacy &amp; Security &gt; Tracking</strong>.</li>
+                <li>Tap the game in the list of apps and switch tracking off (or on again if you change your
+                    mind).</li>
+            </ol>
+        </div>
+        <p>Other iOS privacy controls you can use, whatever build you have:</p>
+        <ul>
+            <li><strong>Limit Apple&rsquo;s own ad tracking:</strong> <em>Settings &gt; Privacy &amp; Security &gt;
+                Tracking &gt; Apps Allowed to Request to Track</em> &mdash; switch off the individual apps you do
+                not want to ask you. (The label was &ldquo;Limit Ad Tracking&rdquo; on earlier iOS versions.)</li>
+            <li><strong>Reset the advertising identifier:</strong> <em>Settings &gt; Privacy &amp; Security &gt;
+                Advertising &gt; Reset Advertising Identifier</em> (available on recent iOS versions; older
+                versions expose the same control as &ldquo;Reset Advertising ID&rdquo; under Privacy &amp;
+                Security).</li>
+            <li><strong>Apple Advertising:</strong> <em>Settings &gt; Privacy &amp; Security &gt; Apple
+                Advertising</em> &mdash; turn off Personalized Ads, and use &ldquo;Delete Advertising Data&rdquo;
+                to clear Apple&rsquo;s ad data.</li>
+        </ul>
+        <p>
+            We do not use fingerprinting, device graphs, or probabilistic multi-app matching in place of ATT, and
+            we do not attempt to circumvent an ATT denial. Where a build we ship requires an
+            <strong>App Privacy &ldquo;privacy nutrition label&rdquo;</strong> or a privacy manifest, those
+            declarations describe the same categories and purposes as this section. Data collected for this
+            section&rsquo;s purposes is limited to the purposes described here, and is not used for any other
+            purpose. A build that does not integrate a tracking SDK &mdash; such as the current iOS release
+            &mdash; accesses no IDFA and declares no tracking.
         </p>
 
-        <p><strong>Children's Privacy and Ads</strong></p>
-        <p>Our game is intended for users aged 16 and above. We do not knowingly collect personal information
-            from children under 13. Where applicable by law, only non-personalized ads will be shown to children
-            to comply with COPPA and other regulations.</p>
+        <!-- ANDROID AAID -->
+        <h2 id="aaid">7. Android: Advertising ID (AAID) and Google Controls</h2>
+        <p>
+            On Android builds that serve advertising, ads are supported by the <strong>Android Advertising ID
+            (AAID)</strong>. You are always able to reset it, delete it, or opt out of personalised advertising,
+            and doing so does not reduce any game feature. A build with no advertising SDK does not access the
+            AAID at all.
+        </p>
+        <div class="policy-callout callout-android">
+            <span class="policy-callout-label">Android: opt out of personalised ads</span>
+            <ol>
+                <li>Open the <strong>Settings</strong> app.</li>
+                <li>Tap <strong>Privacy &amp; security</strong> (or <em>Google</em> on some devices) &rarr;
+                    <strong>Ads</strong>.</li>
+                <li>Tap <strong>Delete advertising ID</strong> &mdash; this applies immediately &mdash; and/or
+                    turn <strong>Opt out of Ads Personalization</strong> on.</li>
+                <li>To review per-app ad use, return to <em>Ads</em> &rarr; <em>App-level ad settings</em> and
+                    delete or reset the advertising ID for individual apps.</li>
+            </ol>
+        </div>
+        <p>
+            Our games request only the permissions they need to function, and they do not request background
+            location. In-game, where a title offers it, a <strong>Reset Advertising ID</strong> or privacy options
+            control performs the same reset from inside the game. When no advertising identifier is available, our
+            ad partners fall back to non-personalized or contextual advertising. If Google Play has flagged a title
+            or session as child-directed, ad partners are instructed to operate in child-directed /
+            non-personalized mode.
+        </p>
 
-        <h2>9. Security Measures</h2>
-        <p>We take data security seriously and follow secure development practices to minimize risks of data
-            leakage or vulnerabilities.</p>
-        <p>For advertising data, all information collected by our advertising partners is handled securely by
-            each respective provider in accordance with their own privacy and security policies. Mimi Games does not directly access or store
-            any personal information collected for ads.</p>
-        <p>All diagnostic and performance data transmitted from your device is encrypted in transit using
-            HTTPS/TLS.</p>
-        <p>We implement industry-standard security measures to protect collected data against unauthorized
-            access, disclosure, or misuse.</p>
-        <p>Since our app only collects limited diagnostic data, no personal or sensitive user information is at
-            risk.</p>
+        <!-- PARTNERS -->
+        <h2 id="partners">8. Advertising, Mediation &amp; Other Third-Party Partners</h2>
+        <p>
+            The partners below are the ones we may integrate to keep the games free, to serve and measure ads, and
+            to improve them. They are listed here so that this policy stays accurate when a build adopts them.
+            <strong>None of them is present in the current iOS release.</strong> For any given title, only the
+            SDKs actually compiled into that build receive data, and that build&rsquo;s
+            <strong>App Store &ldquo;App Privacy&rdquo;</strong> answers and
+            <strong>Google Play &ldquo;Data Safety&rdquo;</strong> form are the authoritative per-title
+            disclosure. Where an SDK is not integrated into a build, that SDK receives no data from that build.
+        </p>
 
-        <h2>10. Data Retention &amp; Deletion</h2>
-        <p> <strong>Mimi Games</strong> (developed by Muhammad Ahsen) does not use user accounts or store
-            personal data on our servers, ensuring your gameplay remains safe and anonymous. Most data collected
-            by our third-party partners (such as AdMob or InMobi) is linked only to your device's Advertising
-            ID; you can delete this data yourself at any time by opening your Android device Settings, navigate
-            to Google &gt; Ads, and tapping "Delete advertising ID."</p>
-        <p>Activity data collected by Firebase and Unity Analytics is used anonymously to improve gameplay; to
-            stop this collection and delete associated identifiers, please clear your app cache or reset your
-            Advertising ID. Similarly, technical data like crash logs are collected to improve stability and,
-            because they are not linked to a specific identity, they are automatically purged by our service
-            providers according to their standard 90-day retention policies.</p>
+<h3>8.1 Advertising networks &amp; mediation</h3>
+        <p>
+            Purpose: ad delivery, frequency capping, ad measurement, conversion attribution, and invalid-traffic
+            prevention. These partners act as independent controllers for their own processing.
+        </p>
+        <div class="policy-table-wrap">
+            <table class="policy-table policy-table--responsive">
+                <thead>
+                    <tr>
+                        <th>Partner</th>
+                        <th>Role</th>
+                        <th>Privacy policy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Partner">Google AdMob &amp; Ad Manager</td>
+                        <td data-label="Role">Ad network, mediation</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://policies.google.com/privacy" target="_blank"
+                                rel="noopener">Google Privacy ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Partner">Unity LevelPlay (powered by IronSource)</td>
+                        <td data-label="Role">Mediation</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://unity.com/legal/privacy-policy" target="_blank"
+                                rel="noopener">Unity Privacy ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Partner">Unity Ads</td>
+                        <td data-label="Role">Ad network</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://unity.com/legal/privacy-policy" target="_blank"
+                                rel="noopener">Unity Privacy ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Partner">InMobi</td>
+                        <td data-label="Role">Ad network</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://www.inmobi.com/privacy-policy" target="_blank"
+                                rel="noopener">InMobi Privacy ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Partner">AppLovin</td>
+                        <td data-label="Role">Ad network / mediation</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://legal.applovin.com/privacy/" target="_blank"
+                                rel="noopener">AppLovin Privacy ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Partner">Meta Audience Network</td>
+                        <td data-label="Role">Ad network</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://www.facebook.com/privacy/policy/" target="_blank"
+                                rel="noopener">Meta Privacy ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Partner">Mintegral</td>
+                        <td data-label="Role">Ad network</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://www.mintegral.com/en/privacy" target="_blank"
+                                rel="noopener">Mintegral Privacy ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Partner">Chartboost</td>
+                        <td data-label="Role">Ad network</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://www.chartboost.com/legal/privacy-policy/" target="_blank"
+                                rel="noopener">Chartboost Privacy ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Partner">Pangle</td>
+                        <td data-label="Role">Ad network</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://www.pangleglobal.com/privacy/enduser-en" target="_blank"
+                                rel="noopener">Pangle Privacy ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td data-label="Partner">TikTok (Pangle for Business SDK)</td>
+                        <td data-label="Role">Ad network</td>
+                        <td data-label="Privacy policy">
+                            <a href="https://ads.tiktok.com/i18n/official/policy/privacy" target="_blank"
+                                rel="noopener">TikTok Ads Privacy ↗</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-        <p><strong>Purchase Token Retention</strong></p>
-        <p>Purchase tokens and transaction records generated via the Google Play Billing API are
-            retained and validated <strong>for as long as the user's app installation or linked
-                account remains active</strong>. Continuous validation is necessary to maintain
-            entitlements (e.g., unlocked content, subscriptions) and prevent fraudulent re-use of
-            consumed tokens. Upon verified account or app deletion:
+        <h3>8.2 Analytics, diagnostics &amp; backend services</h3>
+        <div class="sdk-grid">
+            <div class="sdk-item"><span class="sdk-name">Firebase Analytics</span><a
+                    href="https://firebase.google.com/support/privacy" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">Firebase Crashlytics</span><a
+                    href="https://firebase.google.com/support/privacy" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">Firebase Cloud Messaging</span><a
+                    href="https://firebase.google.com/support/privacy" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">Firebase Remote Config</span><a
+                    href="https://firebase.google.com/support/privacy" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">Unity Analytics</span><a
+                    href="https://unity.com/legal/privacy-policy" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">GameAnalytics</span><a
+                    href="https://gameanalytics.com/trust/privacy/privacy-notice" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">AppMetrica</span><a
+                    href="https://appmetrica.yandex.com/docs/en/data-security/gdpr" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">ByteBrew</span><a
+                    href="https://docs.bytebrew.io/BBSettings/privacypolicy" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">Google Analytics 4 (website)</span><a
+                    href="https://policies.google.com/privacy" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+        </div>
+
+        <h3>8.3 Attribution &amp; marketing measurement</h3>
+        <div class="sdk-grid">
+            <div class="sdk-item"><span class="sdk-name">Adjust</span><a
+                    href="https://www.adjust.com/terms/privacy-policy" class="sdk-link" target="_blank"
+                    rel="noopener">Privacy ↗</a></div>
+        </div>
+        <p>
+            Attribution partners measure whether an install or purchase resulted from an advertising campaign.
+            Where permitted by law and by your platform privacy choices, this can involve the advertising
+            identifier. You can opt out via the same controls in Sections 6, 7 and 15.
+        </p>
+
+        <h3>8.4 Social features</h3>
+        <div class="sdk-grid">
+            <div class="sdk-item"><span class="sdk-name">Apple Game Center</span><a
+                    href="https://developer.apple.com/game-center/" class="sdk-link" target="_blank"
+                    rel="noopener">Apple Game Center ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">Google Play Games Services</span><a
+                    href="https://policies.google.com/privacy" class="sdk-link" target="_blank"
+                    rel="noopener">Google Privacy ↗</a></div>
+        </div>
+
+        <h3>8.5 Billing &amp; payments</h3>
+        <div class="sdk-grid">
+            <div class="sdk-item"><span class="sdk-name">Apple App Store (In-App Purchase / StoreKit)</span><a
+                    href="https://www.apple.com/legal/privacy/" class="sdk-link" target="_blank"
+                    rel="noopener">Apple Privacy ↗</a></div>
+            <div class="sdk-item"><span class="sdk-name">Google Play Billing</span><a
+                    href="https://payments.google.com/payments/monetization/privacy" class="sdk-link"
+                    target="_blank" rel="noopener">Google Payments Privacy ↗</a></div>
+        </div>
+
+        <h3>8.6 How we constrain partners</h3>
+        <ul>
+            <li>We configure each SDK to collect only the data it needs, and disable any collection that is not
+                required for a declared purpose.</li>
+            <li>We do not build our own cross-app advertising profile, and we do not sell player data.</li>
+            <li>We configure ad SDKs for child-directed and under-age treatment where a title is available to
+                children, which restricts them to contextual advertising.</li>
+            <li>Each partner processes data under its own privacy policy; you can read each policy using the
+                links above and the partner's own opt-out controls.</li>
+        </ul>
+
+                <!-- ANALYTICS -->
+        <h2 id="analytics">9. Analytics, Crash Diagnostics &amp; Performance Data</h2>
+        <p>
+            In builds that integrate them, we use analytics to understand how the games are played, and crash
+            reporting to find and fix faults. These tools record events such as session start, session length,
+            cold or warm start, levels completed, tutorial steps, and feature usage, together with crash stack
+            traces, ANR (app-not-responding) events and performance traces. <strong>The current iOS release
+            includes no analytics or crash SDK, so none of this is collected in that build.</strong>
         </p>
         <ul>
-            <li>Locally cached purchase tokens are erased immediately upon app uninstall.</li>
-            <li>Any server-side transaction records held by Mimi Games are deleted within <strong>30 days</strong> of receiving a verified data-deletion request.</li>
-            <li>Financial records (Order IDs, amounts) required for tax or accounting purposes are retained for up to <strong>7 years</strong> as mandated by applicable law, after which they are permanently deleted.</li>
+            <li><strong>Firebase Analytics / Unity Analytics, where integrated:</strong> attach events to a
+                random installation identifier (an App Instance ID) rather than to a person, so sessions can be
+                counted and grouped. The Android Advertising ID may also be used as an analytics identifier where
+                you have not reset it and where permitted; resetting or deleting the AAID severs that link.</li>
+            <li><strong>Firebase Crashlytics, where integrated:</strong> records the crash, the device/OS version
+                and the stack trace. It does not collect your contacts, files or messages.</li>
+            <li><strong>Firebase Remote Config, where integrated:</strong> allows us to change game configuration
+                remotely. It delivers configuration values to the app and, where enabled, records that a fetch
+                succeeded.</li>
         </ul>
-        <p> <strong>Specific Inquiry:</strong> If you have a specific inquiry regarding data handling or wish to
-            make a formal data deletion
-            request, please contact us at <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>, and we will respond to all legitimate
-            requests within 30 days. This comprehensive approach ensures transparency and compliance with Google
-            Play Console Data Safety policies regarding user data and retention.</p>
-
-        <h2>11. Your Rights (GDPR &amp; CCPA)</h2>
-        <p>You have the right to access, correct, or request the deletion of your data. You may also opt-out of
-            personalized advertising at any time. To exercise these rights, please contact us via the email
-            provided in contact section.</p>
-        <p>Under data protection laws you may still exercise the following rights regarding information
-            processed by us or our processors:</p>
+        <p>
+            Analytics data is used to determine what to fix first, to balance difficulty, to measure whether an
+            update improved things, and to detect crashes immediately after an update. It is not used to build an
+            advertising profile of you, and it is never sold. Crash logs and performance traces are typically
+            purged by our providers after <strong>90 days</strong>.
+        </p>
+        <p>You can stop this collection yourself at any time:</p>
         <ul>
-            <li><strong>Right of Access</strong> – Request to know what information is collected about you.</li>
-            <li><strong>Right to Rectification</strong> – Request corrections to inaccurate or incomplete data.</li>
-            <li><strong>Right to Erasure ("Right to be Forgotten")</strong> – Request deletion of data, where applicable.</li>
-            <li><strong>Right to Restrict Processing</strong> – Request limitations on how your data is processed.</li>
-            <li><strong>Right to Data Portability</strong> – Request a copy of your data in a machine-readable format.</li>
-            <li><strong>Right to Object</strong> – Object to processing where applicable.</li>
-            <li><strong>Right to Lodge a Complaint</strong> – File a complaint with your local Data Protection Authority.</li>
+            <li><strong>Android:</strong> reset or delete the Advertising ID (<em>Settings &gt; Google &gt;
+                Ads</em>), then clear the game&rsquo;s data (<em>Settings &gt; Apps &gt; [Game] &gt; Storage
+                &gt; Clear data</em>). Clearing data generates a new installation identifier.</li>
+            <li><strong>iOS:</strong> delete the app and reinstall it to generate a new vendor/instance
+                identifier, and use <em>Settings &gt; Privacy &amp; Security &gt; Advertising &gt; Reset
+                Advertising Identifier</em> where available.</li>
+            <li><strong>Either platform:</strong> you can also submit a deletion request as described in
+                Section 16.</li>
         </ul>
-        <p>Since collected data and performance data is handled by Google Play Console, Google AdMob, Unity
-            Analytics, Firebase, InMobi, and other integrated third-party SDKs, users should refer to their
-            respective privacy policies for detailed instructions. Key references:</p>
-        <ul>
-            <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
-            <li><a href="https://policies.google.com/technologies/ads" target="_blank">Google AdMob Privacy Policy</a></li>
-            <li><a href="https://unity3d.com/legal/privacy-policy" target="_blank">Unity Privacy Policy (Analytics, Ads &amp; LevelPlay)</a></li>
-            <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
-            <li><a href="https://www.inmobi.com/privacy-policy" target="_blank">InMobi Privacy Policy</a></li>
-            <li><a href="https://developers.ironsrc.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/" target="_blank">IronSource / LevelPlay Privacy Policy</a></li>
-            <li><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice&ldl=en" target="_blank">Google Payments Privacy Notice (Play Billing)</a></li>
-        </ul>
-        <p>You may also contact us at <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> for guidance on exercising these
-            rights.</p>
 
-        <h2>12. How We Keep Your Data Safe</h2>
-        <p>Mimi Games does not collect or store any personal or sensitive user information. Therefore, no
-            personal data is subject to additional processing, storage, or protection requirements.
-            Advertisement-related data and Analytics data is also encrypted and transmitted safely. For a
-            detailed understanding of data handling and safety, consult the Google AdMob privacy policy, Unity Analytics privacy policy,
-            Firebase privacy policy, IronSource / LevelPlay privacy policy, and InMobi privacy policy.</p>
-        <p>For the limited diagnostic and performance information automatically collected (such as crash reports
-            and app performance data), the data is:</p>
-        <ul>
-            <li>Encrypted in transit using HTTPS/TLS.</li>
-            <li>Processed securely according to industry-standard practices.</li>
-            <li>Handled only for technical purposes such as app stability, performance monitoring, and troubleshooting.</li>
-        </ul>
-        <p>We continuously follow secure development practices to help prevent unintended data leakage or
-            vulnerabilities.</p>
+<!-- 9. SOCIAL -->
+        <h2 id="game-services">10. Apple Game Center &amp; Google Play Games Services</h2>
+        <p>
+            Leaderboards, achievements and cross-device progress are provided by the platform, not by us. You
+            only share data here if you choose to sign in to these services inside the game. Both services are
+            optional, and skipping sign-in does not limit gameplay.
+        </p>
 
-        <h2>13. Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time to reflect changes in our practices, services, or
-            legal requirements. When updates are made, we will:</p>
+        <h3>10.1 What is shared</h3>
         <ul>
-            <li>Post the revised policy on this page with an updated "Effective Date."</li>
-            <li>Update the Privacy Policy link in our Google Play store listing to ensure users always have access to the latest version.</li>
+            <li>A platform player identifier (Game Center player ID, or Google Play Games player ID) used to
+                attribute your scores and achievements to you.</li>
+            <li>Your platform display name and avatar, so the game can greet you and show leaderboards. Mimi
+                Games does not store a copy of these on its own systems.</li>
+            <li>Scores, achievement progress, and — where a title enables it — saved game state, synchronised
+                across your devices through Apple or Google.</li>
         </ul>
-        <p>We encourage you to review this Privacy Policy periodically to stay informed about how we handle user
-            data.</p>
+        <p>
+            This data is used only for those social features. We do not use it for advertising, and we do not
+            combine it with our analytics or advertising data sets.
+        </p>
 
-        <h2>14. Contact Us</h2>
-        <p>If you have any questions, you may contact us at:<br>
-            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a><br>
-            <a href="https://www.mimigames.games" target="_blank">www.mimigames.games</a></p>
-        <p>By using our game, you agree to the terms of this Privacy Policy.</p>
-        <p>This Privacy Policy is designed to align with Google Play Developer Policies, the General Data
-            Protection Regulation (GDPR), the California Consumer Privacy Act (CCPA), the Children's Online
-            Privacy Protection Act (COPPA), Google's Families Policy, Google Play Billing API requirements
-            for apps offering digital transactions, and Google Play Games Services (GPGS) integration
-            requirements for social gaming features including leaderboards and achievements.</p>
+        <h3>10.2 Android: manage or delete Play Games data</h3>
+        <div class="policy-callout callout-android">
+            <span class="policy-callout-label">Delete your Google Play Games profile and data</span>
+            <ol>
+                <li>Open the <strong>Google Play Games</strong> app (or the Play Games services section of the
+                    Play Store).</li>
+                <li>Tap your <strong>profile icon</strong> → <em>Settings</em>.</li>
+                <li>Choose whether your profile is public, friends-only or private, and turn off leaderboard
+                    participation if you prefer.</li>
+                <li>To delete permanently, tap <strong>Delete Play Games account &amp; data</strong> and confirm.
+                    This removes leaderboard scores, achievements and cloud-saved game state from Google's
+                    servers.</li>
+            </ol>
+        </div>
+        <p>
+            For anything else in your Google account, including Play Games data, use
+            <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">myaccount.google.com/data-and-privacy</a>.
+            You can also sign out of Play Games inside the game at any time, after which no further Play Games
+            data is transmitted from that session.
+        </p>
+
+                <h3>10.3 iOS: manage or delete Game Center data</h3>
+        <p>
+            Game Center is part of your Apple Account. Apple does not operate a separate Game Center account, so
+            there is no standalone &ldquo;delete Game Center account&rdquo; action. You can stop sharing, delete
+            the data a game has stored, or delete your whole Apple Account:
+        </p>
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">iOS: Game Center controls on iPhone and iPad</span>
+            <ol>
+                <li>Open <strong>Settings</strong> &rarr; your name &rarr; <strong>Game Center</strong> (on
+                    earlier versions: <em>Settings &gt; Game Center</em>).</li>
+                <li>Tap <strong>Sign Out</strong> to disconnect Game Center on this device. Scores and
+                    achievements you already earned remain with your Apple Account.</li>
+                <li>Switch off <strong>Game Center Friends</strong>, or turn off the iCloud game-data option, to
+                    stop sharing further.</li>
+                <li>To delete the data one game has stored in iCloud: <em>Settings &gt; [your name] &gt; iCloud
+                    &gt; Manage Account Storage &gt; [game] &gt; Delete Data</em>. This also removes that
+                    game&rsquo;s saved progress on your other devices.</li>
+                <li>To remove the Game Center identity itself, delete your Apple Account following
+                    <a href="https://support.apple.com/en-us/102283" target="_blank" rel="noopener">Apple&rsquo;s
+                        guidance on the personal information stored with your Apple Account</a>. This is
+                    irreversible and removes the Apple Account together with its iCloud data.</li>
+            </ol>
+        </div>
+        <p>
+            Apple holds this data under its
+            <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Privacy Policy</a>; see
+            also the
+            <a href="https://developer.apple.com/game-center/" target="_blank" rel="noopener">Game Center
+                documentation</a>. Leaderboard entries, achievements and saved games that are deleted cannot be
+            restored, and deleting the Apple Account removes them permanently.
+        </p>
+
+<!-- 10. IAP -->
+        <h2 id="purchases">11. In-App Purchases: Google Play Billing &amp; Apple App Store IAP</h2>
+        <p>
+            Some of our titles offer optional digital purchases — for example remove-ads upgrades, virtual
+            currency, or subscriptions. <strong>All digital purchases are completed exclusively through the
+            Apple App Store or Google Play</strong>, using Apple's In-App Purchase (StoreKit) system or the Google
+            Play Billing API. Apple and Google are the merchant of record for these transactions.
+        </p>
+
+        <h3>11.1 What never reaches us</h3>
+        <p>
+            We do not access, receive or store your card number, bank details, Apple ID password, Google account
+            password, or any full payment credential. Payments are processed, authenticated and charged entirely
+            by Apple or Google under their own terms and privacy notices
+            (<a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">Apple
+                Media Services Terms</a>,
+            <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy
+                Policy</a>,
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy
+                Policy</a>).
+        </p>
+
+        <h3>11.2 What we do receive</h3>
+        <div class="policy-table-wrap">
+            <table class="policy-table policy-table--responsive">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Source</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Data">Store transaction / order identifier</td>
+                        <td data-label="Source">Apple App Store or Google Play</td>
+                        <td data-label="Purpose">Fulfil the purchase, restore purchases, and customer
+                            support</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Product identifier and purchase or subscription status</td>
+                        <td data-label="Source">Apple App Store or Google Play</td>
+                        <td data-label="Purpose">Grant the correct entitlement, including renewals and
+                            cancellations</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Purchase or restore timestamp, and consumption /
+                            acknowledgement state</td>
+                        <td data-label="Source">Google Play Billing (Android)</td>
+                        <td data-label="Purpose">Prevent duplicate grants and refund loops; validate
+                            entitlements</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Transaction validation status</td>
+                        <td data-label="Source">Apple App Store Server API or Google Play Developer API</td>
+                        <td data-label="Purpose">Receipt validation, fraud and refund prevention</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Device and store parameters at the time of purchase</td>
+                        <td data-label="Source">Apple App Store or Google Play</td>
+                        <td data-label="Purpose">Validate the transaction and detect anomalous or fraudulent
+                            patterns</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>
+            Purchase data is used only for the purposes above. We do not use purchase data for advertising, we do
+            not share it with our ad partners, and we do not build advertising profiles from it.
+        </p>
+
+        <h3>11.3 Manage subscriptions and auto-renewal</h3>
+        <p>Any subscription auto-renews until cancelled. You can cancel at any time, and access continues to the
+            end of the period you have already paid for.</p>
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">iOS: cancel a subscription</span>
+            <ol>
+                <li>Open the <strong>Settings</strong> app and tap your <strong>name</strong> at the top.</li>
+                <li>Tap <strong>Subscriptions</strong> (or open the App Store → your profile → <em>
+                        Subscriptions</em>).</li>
+                <li>Select the Mimi Games subscription and tap <strong>Cancel Subscription</strong>.</li>
+                <li>To cancel immediately instead, use <em>Report a Problem</em> in the App Store, choose
+                    <em>Subscriptions</em> → <em>Request a Refund</em>, and select <strong>Continue</strong> to
+                    cancel at once.</li>
+            </ol>
+        </div>
+        <div class="policy-callout callout-android">
+            <span class="policy-callout-label">Android: cancel a subscription</span>
+            <ol>
+                <li>Open the <strong>Google Play Store</strong> app.</li>
+                <li>Tap your <strong>profile icon</strong> → <em>Payments &amp; subscriptions</em> →
+                    <em>Subscriptions</em>.</li>
+                <li>Select the relevant title and tap <strong>Cancel subscription</strong>.</li>
+                <li>Alternatively: <em>Settings &gt; Apps &gt; Google Play Store &gt; Notifications</em> is not
+                    required — cancellation is handled in the Play Store itself.</li>
+            </ol>
+        </div>
+
+        <h3>11.4 Request a refund</h3>
+        <p>
+            Because Apple and Google process the payment, refund eligibility and approval are decided by them, and
+            we cannot issue refunds directly for digital items. If a purchase was made through a store, the
+            fastest route is the store's own refund channel:
+        </p>
+        <ul>
+            <li><strong>iOS:</strong> use the App Store's
+                <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>
+                refund request flow, or Apple's
+                <a href="https://support.apple.com/en-us/118223" target="_blank" rel="noopener">refund request
+                    guidance</a>.</li>
+            <li><strong>Android:</strong> open
+                <a href="https://play.google.com/store/account/orderhistory" target="_blank"
+                    rel="noopener">play.google.com/store/account/orderhistory</a>, find the order, and select
+                <em>Request a refund</em>, or read
+                <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google
+                    Play's refund policy</a>.</li>
+        </ul>
+        <p>
+            In every case, email <a href="mailto:support@mimigames.games">support@mimigames.games</a> with your
+            order identifier and we will support your request with the store, including unlocking anything that
+            was paid for but not delivered.
+        </p>
+
+        <h3>11.5 Restore purchases</h3>
+        <p>
+            If you reinstall the app or switch devices, sign in to the same Apple ID or Google account that made
+            the purchase and use the in-game <strong>Restore Purchases</strong> option where available. Store
+            entitlements are then re-granted automatically, and cached purchase tokens stored on the old device
+            are deleted with that device. Progress that was never synchronised (see Section 10 for Game Center and
+            Play Games saving) cannot be transferred because we never held a copy of it.
+        </p>
+
+        <h3>11.6 Retention of purchase records</h3>
+        <ul>
+            <li>Entitlement records are kept while your installation is active, and for as long as needed to
+                restore or validate a purchase.</li>
+            <li>Non-legally-required purchase records are deleted within <strong>30 days</strong> of a verified
+                deletion request.</li>
+            <li>Financial records such as order identifiers and amounts are retained for up to
+                <strong>7 years</strong> only where tax or accounting law requires it, after which they are
+                permanently deleted.</li>
+        </ul>
+
+        <h3>11.7 Purchases by minors</h3>
+        <p>
+            Where a title is tagged under the Google Play Families Policy, purchases by users under 18 require
+            parental or guardian approval through Google Play's own parental controls, and our apps use no
+            alternative checkout that could bypass it. On Apple platforms, purchases are made through your Apple
+            ID, and Apple's Screen Time, Ask to Buy and Family Sharing controls apply. We do not knowingly
+            collect personal information from children in connection with a purchase transaction.
+        </p>
+
+        <!-- 11. PUSH -->
+        <h2 id="notifications">12. Push Notifications</h2>
+        <p>
+            If a title offers notifications — for example important game updates, maintenance notices or offers —
+            we send them <strong>only after you have granted notification permission</strong>. Declining
+            permission removes notifications and does not affect any other feature. Notification delivery uses
+            <strong>Apple Push Notification service (APNs)</strong> on iOS and <strong>Firebase Cloud
+                Messaging (FCM)</strong> on Android. These services receive the delivery token and delivery
+            metadata, such as whether a message was delivered; they are not used for advertising purposes.
+        </p>
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">iOS: turn notifications off</span>
+            <ol>
+                <li>Open <strong>Settings</strong> → <strong>Notifications</strong>.</li>
+                <li>Select the game, then set <strong>Allow Notifications</strong> to off.</li>
+            </ol>
+        </div>
+        <div class="policy-callout callout-android">
+            <span class="policy-callout-label">Android: turn notifications off</span>
+            <ol>
+                <li>Open <strong>Settings</strong> → <strong>Apps</strong> → <strong>[Game]</strong>.</li>
+                <li>Tap <strong>Notifications</strong> and switch them off.</li>
+            </ol>
+        </div>
+
+        <!-- 12. USER PROVIDED INFO -->
+        <h2 id="your-info">13. Information You Give Us (Support, Email &amp; Website)</h2>
+        <p>
+            This is the only place where you give us personal information, and it happens entirely at your
+            choice. The apps themselves never ask for your name or email address.
+        </p>
+        <div class="policy-table-wrap">
+            <table class="policy-table policy-table--responsive">
+                <thead>
+                    <tr>
+                        <th>Channel</th>
+                        <th>What we receive</th>
+                        <th>Why</th>
+                        <th>Retention</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Channel">Support form on this site</td>
+                        <td data-label="What we receive">The name you type, your email address, the game, the
+                            support topic, your message, and any optional screenshot or video link</td>
+                        <td data-label="Why">To answer you, reproduce and fix the bug, and keep a record of the
+                            resolution</td>
+                        <td data-label="Retention">Up to 24 months after the issue is closed</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Channel">Email or phone / WhatsApp</td>
+                        <td data-label="What we receive">Whatever you choose to include, plus your email address
+                            or phone number</td>
+                        <td data-label="Why">To answer your question or support your purchase</td>
+                        <td data-label="Retention">Up to 24 months after the issue is closed</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Channel">Website browsing</td>
+                        <td data-label="What we receive">IP-derived city, browser and device type, pages viewed,
+                            referrer, timestamps</td>
+                        <td data-label="Why">To find and fix broken pages and improve our support content</td>
+                        <td data-label="Retention">Up to 14 months in aggregate analytics reports</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>
+            Support correspondence is stored in access-restricted company email, is used only to respond to you,
+            and is <strong>never sold, never shared with advertising partners, and never used for advertising or
+                marketing lists</strong>. We do not add you to a newsletter because you contacted support. We never
+            ask you for your Apple ID or Google password, your passcode, or your full card or bank details — and we
+            never ask for payment information by email. If anyone claiming to be Mimi Games asks for those, do not
+            share them, and report it to
+            <a href="mailto:support@mimigames.games">support@mimigames.games</a>.
+        </p>
+
+        <!-- 13. CHILDREN -->
+        <h2 id="children">14. Children's Privacy</h2>
+        <p>
+            Our games are intended for users aged <strong>16 and above</strong> and are not directed at children
+            under 13. We do not knowingly collect, use, or share personal information from children under 13,
+            and we do not require an account, an email address, or any personal detail to play.
+        </p>
+        <p>To make that meaningful in practice:</p>
+        <ul>
+            <li><strong>No behavioural advertising to children.</strong> Users known or flagged to be children —
+                including anyone who is identified as under 13, or under the applicable consent age (16 in much of
+                the EEA and UK, 13 elsewhere) — are shown <strong>non-personalized and contextual
+                    advertising only</strong>, and in a build with no advertising SDK they see no advertising at
+                    all.</li>
+            <li><strong>No IDFA access for children.</strong> Where a child-directed or under-age flag is set
+                for a title, ad partners are instructed to operate in child-directed treatment, in which they do
+                not access the IDFA and use contextual advertising only.</li>
+            <li><strong>No personal data in analytics.</strong> Our analytics events are not linked to a person,
+                and we do not use them to build a profile of a child.</li>
+            <li><strong>No chat, no user-generated content, no precise location, and no contacts or photos.</strong>
+                The apps do not include any of these features.</li>
+            <li><strong>Parental controls.</strong> Purchases by minors require approval through the store's own
+                parental controls on both Apple and Google platforms. We implement no alternative checkout.</li>
+            <li><strong>No marketing to children.</strong> We do not send marketing communications to children
+                and do not run personalised campaigns for them.</li>
+        </ul>
+        <p>
+            Where a title is listed in the <strong>Google Play Families</strong> program, that listing
+            certifies compliance with the Families Policy, including contextual-only advertising, no interest-based
+            advertising, no interstitials on app open or at the start of gameplay content, no phone-home ads, no
+            data collection beyond the approved data types, and parental approval for purchases. In a build that
+            contains no advertising SDK there are no advertisements to personalise in the first place, and no data
+            is collected from any user, child or adult.
+        </p>
+        <p>
+            Where a title is not listed in the Apple <strong>Kids</strong> category it does not use the Kids API, and
+            none of our games require it. In the current iOS release, no data is collected from anyone at all —
+            including children — because the build contains no SDKs. If you are
+            a parent or guardian and you believe a child under 13 has provided us personal information — for
+            example by emailing support — contact us at
+            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>. We will verify the request,
+            delete the information, and confirm to you. You may also ask us to review which advertising mode was
+            used for a session, and we will check it.
+        </p>
+
+        <!-- 14. CHOICES -->
+        <h2 id="choices">15. Your Privacy Choices &amp; Opt-Outs</h2>
+        <p>
+            You stay in control. Every control below is free, available at any time, and does not reduce any game
+            feature.
+        </p>
+
+        <h3>15.1 Refuse or withdraw advertising tracking</h3>
+        <div class="policy-callout callout-ios">
+            <span class="policy-callout-label">iOS (14.5 and later)</span>
+            <ol>
+                <li><strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong> — turn tracking off for
+                    this game, or set the game to “Ask App Not to Track”.</li>
+                <li><strong>Settings &gt; Privacy &amp; Security &gt; Tracking &gt; Apps Allowed to Request to
+                        Track</strong> — switch off individual apps so they cannot ask.</li>
+                <li><strong>Settings &gt; Privacy &amp; Security &gt; Apple Advertising</strong> — turn off
+                    Personalized Ads, and use “Delete Advertising Data”.</li>
+                <li><strong>Settings &gt; Privacy &amp; Security &gt; Advertising</strong> — reset the
+                    advertising identifier where this option is available on your version of iOS.</li>
+            </ol>
+        </div>
+        <div class="policy-callout callout-android">
+            <span class="policy-callout-label">Android</span>
+            <ol>
+                <li><strong>Settings &gt; Google &gt; Ads</strong> — toggle “Opt out of Ads Personalization”.</li>
+                <li><strong>Settings &gt; Google &gt; Ads &gt; Delete advertising ID</strong> — deletes it
+                    immediately and a new one is generated later.</li>
+                <li><strong>Settings &gt; Apps &gt; Google Play Store &gt; Data safety</strong> — review and
+                    control data-related permissions.</li>
+                <li><strong>Google Play</strong> — review the app's <em>Data safety</em> and
+                    <em>Installed apps</em> permissions, and use <em>Settings &gt; Apps &gt; [Game] &gt; Storage
+                    &gt; Clear data</em> to erase local data.</li>
+            </ol>
+        </div>
+
+        <h3>15.2 In-game controls</h3>
+        <p>
+            Where a title provides an in-game privacy options menu or a “Reset Advertising ID” control, you can
+            revoke consent and reset your identifier from inside the game. In-game options never remove gameplay
+            features, and the current ATT status can be read at
+            <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em> on iOS.
+        </p>
+
+        <h3>15.3 “Do Not Sell or Share My Personal Information” (California)</h3>
+        <p>
+            We do not sell personal information, and we do not share it for cross-context behavioural advertising
+            as those terms are defined by the CCPA/CPRA. We therefore do not operate a “Do Not Sell or Share” link
+            or a preference toggle. If you have nevertheless enabled <em>Limit Ad Tracking</em>, <em>Ask App Not
+            to Track</em>, or a browser “Do Not Sell” signal, we honour it: you will receive non-personalized ads,
+            and you can email
+            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> to ask us to confirm how your
+            data has been handled or to request deletion.
+        </p>
+
+        <h3>15.4 Consent and how we demonstrate it</h3>
+        <p>
+            Where a platform requires consent before personalising ads or enabling tracking, our SDKs are
+            configured to wait for that consent. If consent is refused or withdrawn, advertising falls back to
+            non-personalized delivery. The consent or denial state is stored on your device only, and is
+            transmitted to the relevant ad partner so that it is honoured app-wide.
+        </p>
+
+        <!-- 15. DELETION -->
+        <h2 id="deletion">16. Data Retention, Deletion &amp; Data Deletion Requests</h2>
+        <p>
+            Our games have no Mimi Games account, so there is no in-app account to delete. You still have the
+            right to request deletion of any data associated with your device or installation, and we honour that
+            request. Step-by-step self-service instructions are on our
+            <a href="data-deletion.html">Data Deletion Request page</a>.
+        </p>
+
+        <h3>16.1 Retention by data type</h3>
+        <div class="policy-table-wrap">
+            <table class="policy-table policy-table--responsive">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Held by</th>
+                        <th>How to delete</th>
+                        <th>Retention</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Data">Gameplay progress, settings, XP, unlocks</td>
+                        <td data-label="Held by">Your device only</td>
+                        <td data-label="How to delete">Uninstall, or clear the app's storage</td>
+                        <td data-label="Retention">Until you clear or uninstall the app</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Advertising identifier (IDFA / AAID)</td>
+                        <td data-label="Held by">Your device, and ad partners</td>
+                        <td data-label="How to delete">Reset or delete the advertising ID in system settings
+                            (Sections 6 and 7)</td>
+                        <td data-label="Retention">Resets immediately; partner data follows their retention
+                            policies</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Analytics events and installation ID</td>
+                        <td data-label="Held by">Google (Firebase), Unity and other analytics providers</td>
+                        <td data-label="How to delete">Clear app data or uninstall (new ID on reinstall), or send
+                            us a request</td>
+                        <td data-label="Retention">Typically 14 months in aggregate form</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Crash logs and performance diagnostics</td>
+                        <td data-label="Held by">Google (Crashlytics) and Unity</td>
+                        <td data-label="How to delete">Not individually deletable — automatically purged by the
+                            provider</td>
+                        <td data-label="Retention">Approximately 90 days</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Purchase entitlements and tokens</td>
+                        <td data-label="Held by">Mimi Games, plus the store on your device</td>
+                        <td data-label="How to delete">Email a deletion request; locally cached tokens are erased
+                            on uninstall</td>
+                        <td data-label="Retention">Lifetime of the active installation; deleted within 30 days of
+                            a request</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Financial and tax records (order IDs, amounts)</td>
+                        <td data-label="Held by">Mimi Games</td>
+                        <td data-label="How to delete">Not deletable while a legal retention duty applies</td>
+                        <td data-label="Retention">Up to 7 years, then permanently deleted</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Game Center or Play Games profile, scores, achievements, saved
+                            games</td>
+                        <td data-label="Held by">Apple or Google</td>
+                        <td data-label="How to delete">Delete the platform profile in the Game Center or Play
+                            Games settings (Section 10)</td>
+                        <td data-label="Retention">Permanent on deletion by the platform</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Support correspondence</td>
+                        <td data-label="Held by">Mimi Games</td>
+                        <td data-label="How to delete">Email a deletion request</td>
+                        <td data-label="Retention">Up to 24 months after the issue closes</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Data">Website analytics</td>
+                        <td data-label="Held by">Google Analytics</td>
+                        <td data-label="How to delete">Use Google's
+                            <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">data
+                                &amp; privacy controls</a>, or ask us</td>
+                        <td data-label="Retention">Up to 14 months</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>16.2 Submitting a deletion request</h3>
+        <div class="policy-callout">
+            <span class="policy-callout-label">How to request deletion of your data</span>
+            <ol>
+                <li>Email <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> with the
+                    subject line <strong>“Data Deletion Request”</strong>.</li>
+                <li>Tell us the game, the platform (iOS or Android), and — if you have it — the relevant
+                    identifier: your advertising ID (IDFA or AAID), your device or instance ID, or your store
+                    order ID. You do not need to provide an advertising identifier; any of these is enough for us
+                    to act.</li>
+                <li>If your request concerns a purchase, include the order identifier so we can find the
+                    record.</li>
+                <li>We may ask for a minimal amount of information to verify the request, and we will not request
+                    more than is necessary.</li>
+                <li>We respond to verified requests <strong>within 30 days</strong>, at no cost, and we will tell
+                    you what we deleted and what we are legally required to keep.</li>
+            </ol>
+        </div>
+        <p>
+            We do not delete data that we are legally required to retain, such as tax and accounting records, but
+            we restrict that retained data to the legal purpose and delete it as soon as the duty expires. We do
+            not discriminate against you for exercising a privacy right, and we do not penalise you for refusing
+            consent or withdrawing it.
+        </p>
+
+        <!-- 16. SECURITY -->
+        <h2 id="security">17. Data Security Measures</h2>
+        <ul>
+            <li><strong>Encryption in transit:</strong> all data is transmitted over HTTPS/TLS connections. We do
+                not request or accept sensitive information over unencrypted channels.</li>
+            <li><strong>Encryption at rest:</strong> our providers encrypt stored data at rest and manage their
+                own access controls and certifications.</li>
+            <li><strong>Data minimisation:</strong> we collect only what is needed for the declared purpose, and
+                we do not collect the categories listed in Section 5.2 at all.</li>
+            <li><strong>No payment credentials:</strong> card and account credentials are handled exclusively by
+                Apple and Google and never reach our systems.</li>
+            <li><strong>Access control:</strong> where we hold a record ourselves, access is limited to the
+                studio developer for support, legal and accounting purposes. We do not sell data and do not share
+                it with third parties for their own purposes.</li>
+            <li><strong>Spam and abuse protection:</strong> our support form includes a hidden honeypot field that silently
+                rejects automated submissions, so they are filtered before they reach the support inbox.</li>
+            <li><strong>Vendor diligence:</strong> we configure third-party SDKs to the minimum collection
+                needed and rely on providers' published privacy and security programmes.</li>
+            <li><strong>Incident response:</strong> if we discover a breach affecting your data, we will
+                investigate, mitigate, and notify you and the relevant supervisory authority within the time
+                required by applicable law, and provide the information you need to protect yourself.</li>
+        </ul>
+
+        <!-- 17. RIGHTS -->
+        <h2 id="rights">18. Your Legal Rights</h2>
+        <p>
+            Depending on where you live, you may have the following rights over personal information. Mimi Games
+            holds very little personal information — mainly support correspondence and purchase records — so most
+            requests are straightforward.
+        </p>
+        <div class="policy-table-wrap">
+            <table class="policy-table policy-table--responsive">
+                <thead>
+                    <tr>
+                        <th>Right</th>
+                        <th>What it means for you</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Right">Access / portability</td>
+                        <td data-label="What it means for you">Ask what personal information we hold about you and
+                            request a copy in a portable format.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Right">Correction</td>
+                        <td data-label="What it means for you">Ask us to correct inaccurate or incomplete
+                            information, such as a mistyped email address in a support record.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Right">Erasure</td>
+                        <td data-label="What it means for you">Ask us to delete your information where we have no
+                            overriding legal reason to keep it.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Right">Restriction / objection</td>
+                        <td data-label="What it means for you">Ask us to limit or stop processing, including
+                            objecting to processing based on legitimate interests.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Right">Withdraw consent</td>
+                        <td data-label="What it means for you">Change your mind about consent at any time, in
+                            device settings or by emailing us. Withdrawal is as easy as giving consent.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Right">Complaint</td>
+                        <td data-label="What it means for you">Complain to your local data protection authority.
+                            We would rather you tell us first, but you are free to go straight to a regulator.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Right">Non-discrimination (California)</td>
+                        <td data-label="What it means for you">We will not deny you a service, charge a different
+                            price, or provide a different level of service because you exercised a privacy
+                            right.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>
+            <strong>How to exercise a right:</strong> email
+            <a href="mailto:developer@mimigames.games">developer@mimigames.games</a> with “Privacy Request” in the
+            subject line and tell us which right you want to exercise and which game or email address it relates
+            to. We respond within the period required by applicable law — typically within one month under the
+            GDPR and UK GDPR, and within 45 days under the CCPA/CPRA — and we aim to complete every request within
+            30 days. We do not charge for this.
+        </p>
+        <p>
+            <strong>California specifics.</strong> In the 12 months preceding this update, the categories of
+            personal information we have processed depend on the build and on which of our services you use:
+            <strong>in the current iOS release, none</strong>, because that build contains no SDKs. Across builds
+            that do integrate SDKs, and across this website, the categories are: identifiers (advertising and
+            device identifiers), internet and other electronic activity (usage and ad-interaction data), commercial
+            information (purchase and entitlement records), approximate geolocation inferred from IP address, and
+            contact information that you provide to us in support correspondence. Our sources are you, our service
+            providers and SDKs, and our advertising partners; our business purposes are advertising and
+            measurement, analytics, app functionality, security and customer support. We do not sell these
+            categories and we do not share them for cross-context behavioural advertising. Each title&rsquo;s App
+            Privacy section and Data Safety form lists the categories that apply to that specific build.
+        </p>
+        <p>
+            <strong>Automated decision-making.</strong> We do not use automated decision-making that produces legal
+            or similarly significant effects on you. Advertising personalisation is performed by our ad partners
+            under their own policies and only where your consent or opt-in state allows it.
+        </p>
+        <p>
+            <strong>Representative in the EEA and UK.</strong> Where Article 27 GDPR or its UK equivalent requires
+            us to appoint an EU or UK representative, our current representative details are available on request
+            from <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>.
+        </p>
+
+        <!-- 18. TRANSFERS -->
+        <h2 id="transfers">19. International Data Transfers</h2>
+        <p>
+            Mimi Games is based in Pakistan. Data collected by our SDKs and providers is processed in the
+            countries in which those providers operate, primarily the United States, the European Economic Area
+            and India. Where a provider transfers personal information internationally, it does so under its own
+            data transfer safeguards, including Standard Contractual Clauses where applicable. We do not sell
+            personal information to third parties in any jurisdiction, and we do not transfer support
+            correspondence outside our own company accounts.
+        </p>
+
+        <!-- 19. CHANGES -->
+        <h2 id="changes">20. Changes to This Policy</h2>
+        <p>
+            We update this policy when our practices, our SDKs, or the law change. Material changes — for example
+            a new data category, a new partner, or a new purpose for existing data — will be highlighted at the
+            top of the page and described in a short summary of what changed and why. The
+            <strong>“Last Updated”</strong> date at the top always reflects the current version.
+        </p>
+        <p>When this policy changes, we will:</p>
+        <ul>
+            <li>Publish the revised policy at this same permanent URL,
+                <strong>www.mimigames.games/privacy-policy</strong>.</li>
+            <li>Update the privacy policy link in both the
+                <strong>Apple App Store Connect</strong> record and the
+                <strong>Google Play Console</strong> listing for each affected title.</li>
+            <li>Update the <strong>App Store “App Privacy”</strong> answers and the
+                <strong>Google Play “Data Safety”</strong> form in the same release as the app change, so the
+                policy and the store disclosures never disagree.</li>
+            <li>Keep the previous version available on request for a reasonable period, so you can see what
+                changed.</li>
+        </ul>
+
+        <!-- 20. CONTACT -->
+        <h2 id="contact">21. Contact Us, Complaints &amp; Escalation</h2>
+        <div class="policy-callout">
+            <span class="policy-callout-label">Privacy, legal &amp; data rights</span>
+            <p>
+                <strong>Mimi Games (Muhammad Ahsen)</strong><br>
+                Sargodha, Punjab, Pakistan<br>
+                Privacy &amp; data requests:
+                <a href="mailto:developer@mimigames.games">developer@mimigames.games</a><br>
+                Player support: <a href="mailto:support@mimigames.games">support@mimigames.games</a> ·
+                <a href="tel:+923044593186">+92 304 4593186</a><br>
+                Website: <a href="https://www.mimigames.games" target="_blank" rel="noopener">www.mimigames.games</a>
+            </p>
+        </div>
+        <p>
+            If you have a question, a complaint, or a request about this policy or our handling of your data,
+            contact us and we will respond within 30 days (or sooner, where the law requires). We aim to answer
+            player support questions within 24 hours on business days. We welcome constructive criticism and will
+            explain the decisions behind our practices.
+        </p>
+        <p>You may also escalate a concern through the store where you experienced it:</p>
+        <ul>
+            <li><strong>Apple App Store:</strong> use Apple's
+                <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>
+                or contact
+                <a href="https://support.apple.com/en-us/102399" target="_blank" rel="noopener">Apple Support</a>
+                for what Apple lets you see, control and delete for App Store data.</li>
+            <li><strong>Google Play:</strong> use the
+                <a href="https://support.google.com/googleplay/answer/2853570" target="_blank" rel="noopener">flag an app or
+                    review</a> in Google Play, or contact
+                <a href="https://support.google.com/googleplay/android-developer/answer/6112435" target="_blank"
+                    rel="noopener">Google Play Developer Support</a>.</li>
+            <li><strong>Data protection authority:</strong> you may complain directly to the data protection
+                authority in your country of residence or work.</li>
+        </ul>
+
+        <!-- 21. COMMITMENTS -->
+        <h2 id="commitments">22. Our Commitments (Summary)</h2>
+        <ul>
+            <li>We collect the minimum data needed to run the games, show ads where a build serves them,
+                and support you &mdash; and nothing at all in a build with no SDKs.</li>
+            <li>We do not require an account, and we do not ask for your name, contacts, photos or precise
+                location.</li>
+            <li>On iOS we ask permission before tracking, and if you decline, we stop — without limiting any
+                feature.</li>
+            <li>On Android you can reset or delete your advertising ID at any time.</li>
+            <li>Children are shown non-personalized ads only, and no IDFA is accessed for them.</li>
+            <li>Payment credentials are handled only by Apple and Google; we never see them.</li>
+            <li>We do not sell or rent personal information, and we do not share it for cross-context
+                behavioural advertising.</li>
+            <li>We keep data only as long as we need it, and we delete it on request within 30 days.</li>
+            <li>We keep the app binary, this policy, the store privacy labels and the Data Safety forms in
+                agreement, updating all of them together before the release that changes them.</li>
+            <li>A build containing no third-party SDKs collects nothing &mdash; which is what the current iOS
+                release does, exactly as its &ldquo;No Data Collected&rdquo; label states.</li>
+            <li>We never list a partner as active in a build that does not contain it.</li>
+        </ul>
+
+        <div class="policy-footer-note">
+            <p>
+                This policy applies to Mimi Games titles on the Apple App Store and Google Play, and to
+                www.mimigames.games. It was last updated on September 27, 2026. If you have any question about it,
+                email <a href="mailto:developer@mimigames.games">developer@mimigames.games</a>.
+            </p>
+        </div>
 
     </div>
 
