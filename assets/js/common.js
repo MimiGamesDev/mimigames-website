@@ -311,3 +311,18 @@ window.addEventListener('scroll', () => {
 
   lastScroll = scrolled;
 });
+
+// Store-click tracking: shows which pages/articles send players to Google Play / App Store (GA4 event "store_click")
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a || typeof gtag !== 'function') return;
+  var h = a.getAttribute('href') || '';
+  var store = h.indexOf('play.google.com/store/apps') > -1 ? 'google_play' : (h.indexOf('apps.apple.com') > -1 ? 'app_store' : '');
+  if (!store) return;
+  gtag('event', 'store_click', {
+    store: store,
+    link_url: h,
+    cta_id: a.getAttribute('data-cta') || 'link',
+    page_path: location.pathname
+  });
+});

@@ -2681,3 +2681,60 @@ section h2 { background: none; -webkit-text-fill-color: var(--text); color: var(
   }
 }
 
+
+/* ============================================================
+   POLISH PASS — spacing, readability, responsiveness, touch.
+   Keeps the existing theme and art direction; fixes rough edges.
+   ============================================================ */
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
+body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+img { max-width: 100%; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* grid children must be allowed to shrink (fixes Values page overflow) */
+.about-studio-left, .about-studio-right, .two-col > *, .mv-grid > *, .footer-grid > * { min-width: 0; }
+.about-studio-left h2 { overflow-wrap: anywhere; }
+
+/* nav: keep brand on one line */
+.nav-logo-text { flex-direction: row; align-items: baseline; gap: .3em; white-space: nowrap; }
+.nav-logo-name, .nav-logo-accent { font-size: 16px; }
+
+/* buttons: consistent feel */
+.btn { transition: transform .25s ease, background .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease; -webkit-tap-highlight-color: transparent; }
+.btn:active { transform: scale(.97); }
+.play-store-btn { transition: transform .25s ease, box-shadow .25s ease; }
+.play-store-btn:hover { transform: translateY(-2px); }
+.play-store-btn + .play-store-btn { margin-left: 12px; }
+
+/* readability */
+.hero-sub, .section-heading p, .editorial p { line-height: 1.75; }
+.footer-bottom-inner { color: rgba(199,200,170,.62); }
+.footer-bottom-links a { color: rgba(199,200,170,.7); }
+.footer-bottom-links a:hover { color: #c7c8aa; }
+.play-store-small { font-size: 11px; }
+
+/* touch targets: footer + legal links */
+.footer-col ul li a { display: inline-block; padding: 6px 0; }
+.footer-bottom-links { flex-wrap: wrap; gap: 4px 20px; }
+.footer-bottom-links a { padding: 8px 0; display: inline-block; }
+
+@media (max-width: 900px) {
+  .hero-characters { opacity: .55; }
+  .char-left { width: 120px; left: -8px; top: 96px; }
+  .char-right { width: 140px; right: -12px; bottom: 6%; }
+}
+@media (max-width: 600px) {
+  .hero-cta { width: 100%; max-width: 320px; margin-inline: auto; }
+  .hero-cta .btn, .final-cta-btns .btn { width: 100%; text-align: center; justify-content: center; }
+  .about-stat-row { grid-template-columns: 1fr; }
+  .about-studio-left h2 { font-size: clamp(2rem, 9vw, 2.4rem); }
+  .footer-bottom-inner { flex-direction: column; gap: 10px; text-align: center; }
+  .footer-bottom-links { justify-content: center; }
+  .play-store-btn + .play-store-btn { margin: 12px 0 0; }
+}
+@media (max-width: 600px) {
+  .char-left { display: none; }
+  .char-right { width: 110px; right: -10px; bottom: 2%; opacity: .6; }
+}

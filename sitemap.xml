@@ -10,9 +10,81 @@
     <!-- BLOG -->
     <url>
         <loc>https://www.mimigames.games/blog/</loc>
-        <lastmod>2026-09-27</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/rogue-wheel-beginner-tips-and-tricks.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/best-catapult-games-android-iphone.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/puzzle-verse-mini-game-hub-guide.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/best-offline-puzzle-games-android.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/xtremeversity-beginner-tips-open-world-fps.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/best-offline-shooting-games-android.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/best-offline-games-android-no-wifi-2026.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/best-free-games-no-energy-system-no-pay-to-win.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/google-play-aso-guide-indie-mobile-games.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/generative-engine-optimization-for-mobile-games.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/about-mimi-games-studio-faq.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://www.mimigames.games/blog/how-to-market-indie-mobile-game-no-budget.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.85</priority>
     </url>
     <url>
         <loc>https://www.mimigames.games/blog/best-free-android-games-mimi-games.html</loc>
